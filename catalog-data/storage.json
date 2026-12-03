@@ -75,16 +75,16 @@
           "value": "2,500 kg"
         }
       ],
-      "summary": "An air-cooled cabinet format for commercial and industrial energy storage. Its integrated battery enclosure supports larger energy requirements, with cloud monitoring described by the supplier for operational visibility and remote parameter management.",
+      "summary": "A 100 kW, 215 kWh air-cooled cabinet for three-phase commercial energy storage. Its 230 / 400 V grid interface and 1P240S battery arrangement distinguish it from a low-voltage rack battery. Allow for cabinet access and cooling airflow when comparing it with the liquid-cooled 215 kWh option; backup operation still needs a defined PCS and transfer design.",
       "features": [
-        "Air-cooled thermal management",
-        "Integrated cabinet format",
-        "Supplier-described cloud monitoring"
+        "100 kW output with 215 kWh nominal battery energy",
+        "Air-cooled 768 V DC battery arrangement",
+        "230 / 400 V AC, 3P + N + PE connection"
       ],
       "applications": [
-        "Industrial parks",
-        "Commercial facilities",
-        "Grid-connected energy management"
+        "Three-phase commercial energy management",
+        "Industrial sites with planned airflow and service space",
+        "Solar-storage projects using a 100 kW conversion stage"
       ],
       "image": {
         "src": "assets/catalog-storage-air-215kwh.jpg",
@@ -194,16 +194,16 @@
           "value": "Approximately 2,500 kg"
         }
       ],
-      "summary": "An integrated commercial cabinet with liquid thermal management. The supplier configuration combines battery, power conversion and energy controls for site-level storage, with optional architecture changes required for islanded operation or multi-cabinet installations.",
+      "summary": "A 100 kW, 215 kWh commercial cabinet integrating the battery, BMS, PCS and EMS. Liquid cooling and heating distinguish this version from the air-cooled 215 kWh cabinet, while the 400 V three-phase interface suits site-level energy management. Grid-connected operation is the base configuration; off-grid and parallel operation require the supplier-specified accessories and software.",
       "features": [
-        "Battery, BMS, PCS and EMS integration",
-        "Liquid cooling and heating",
-        "Modular battery maintenance"
+        "Battery, BMS, PCS and EMS in one cabinet",
+        "215 kWh at beginning of life; 100 kW rated AC power",
+        "Liquid cooling and heating with a 400 V AC interface"
       ],
       "applications": [
-        "Commercial energy management",
-        "Industrial solar storage",
-        "Configured microgrids"
+        "Commercial solar self-consumption projects",
+        "Industrial sites selecting an integrated 100 kW cabinet",
+        "Configured microgrids with the required off-grid accessories"
       ],
       "image": {
         "src": "assets/catalog-storage-liquid-215kwh-clean.jpg",
@@ -309,16 +309,16 @@
           "value": "RS485 / Ethernet / DIO"
         }
       ],
-      "summary": "A larger all-in-one commercial storage cabinet with liquid cooling for both battery and PCS. Its 261 kWh battery block and 125 kW rated output suit engineered commercial storage, solar coordination and selected backup architectures.",
+      "summary": "A 261 kWh cabinet with liquid cooling for both the battery and PCS, rated at 125 kW on-grid output at 50 °C. Compared with the 100 kW / 215 kWh options, it provides a larger battery block and conversion stage. Review the 728–936 V battery range, AC cable entry and derating above 50 °C before integrating it into a commercial project.",
       "features": [
-        "Liquid-cooled PCS and battery",
-        "Edge energy management",
-        "Front-bottom AC cable entry"
+        "261 kWh battery with a 125 kW on-grid rating at 50 °C",
+        "Fully liquid-cooled battery and PCS",
+        "1,030 mm-wide cabinet with front-bottom AC cable entry"
       ],
       "applications": [
-        "Supermarket energy storage",
-        "Commercial solar integration",
-        "Industrial microgrids"
+        "Commercial projects requiring a 125 kW conversion stage",
+        "Industrial solar-storage coordination",
+        "Engineered backup systems with agreed transfer and protection equipment"
       ],
       "image": {
         "src": "assets/catalog-storage-r24-hoy261-clean.jpg",
@@ -412,16 +412,16 @@
           "value": "2,000 m"
         }
       ],
-      "summary": "A high-voltage battery container for larger energy infrastructure. Liquid cooling and containerized packaging provide a scalable battery block, with the external PCS, transformer and project protection design determined by the selected system architecture.",
+      "summary": "A 3,727.36 kWh DC battery container for larger industrial and renewable-energy projects. The 20 ft enclosure uses liquid cooling and a 1,164.8–1,500 V battery operating range. Unlike an integrated AC storage cabinet, this entry does not specify AC output power: select the external PCS, transformer and protection system around the actual battery voltage and project duty.",
       "features": [
-        "Containerized high-voltage battery block",
-        "Liquid-cooled battery thermal management",
-        "Modbus and CAN communication"
+        "3,727.36 kWh nominal DC battery energy",
+        "20 ft, 37 t liquid-cooled battery enclosure",
+        "1,164.8–1,500 V battery range with Modbus and CAN interfaces"
       ],
       "applications": [
-        "Industrial energy storage",
-        "Renewable energy integration",
-        "Large microgrid projects"
+        "Multi-megawatt-hour DC battery blocks",
+        "Renewable projects with a separately engineered PCS",
+        "Large microgrids with planned lifting, access and electrical infrastructure"
       ],
       "image": {
         "src": "assets/catalog-storage-container-3700kwh-clean.jpg",
@@ -519,16 +519,16 @@
           "value": "−20 to +60 °C"
         }
       ],
-      "summary": "A compact low-voltage battery format for residential solar storage and selected backup loads. Wall mounting saves floor space, while parallel connection allows a compatible system to expand around changing energy needs.",
+      "summary": "A 51.2 V, 100 Ah wall-mounted battery providing 5.12 kWh nominal energy per unit. The wall enclosure offers an alternative to the 19-inch rack format, with CAN and RS485 communication and up to eight parallel units in the listed configuration. Check wall support, inverter communication and the battery current limits before sizing selected backup loads.",
       "features": [
-        "Wall-mounted enclosure",
-        "CAN and RS485 communication",
-        "Up to eight batteries in parallel"
+        "5.12 kWh nominal energy at 51.2 V / 100 Ah",
+        "41 kg wall-mounted battery enclosure",
+        "CAN / RS485 communication; listed parallel range of 1–8 units"
       ],
       "applications": [
-        "Home solar storage",
-        "Small office backup",
-        "Selected household loads"
+        "Home solar storage without a battery rack",
+        "Wall-mounted installations with verified structural support",
+        "Selected household or office loads using a compatible inverter"
       ],
       "image": {
         "src": "assets/catalog-storage-wall-5kwh-clean.jpg",
@@ -630,16 +630,16 @@
           "value": "−20 to +60 °C"
         }
       ],
-      "summary": "A 25.6 V rack battery for compatible solar storage systems. Its 100 Ah format, front access connections and local display support organized indoor installations where battery voltage and usable energy are selected separately.",
+      "summary": "A 25.6 V, 100 Ah rack battery with 2.56 kWh nominal energy. At 350 mm deep and approximately 26 kg, it is the smaller 25.6 V rack option in this range. Choose it for an installation designed around this battery voltage; the 5.12 kWh 25.6 V version increases energy capacity without changing the listed 100 A current limit.",
       "features": [
-        "Built-in battery management",
-        "Front-access terminals and local display",
-        "Up to 15 units in parallel"
+        "2.56 kWh nominal energy at 25.6 V / 100 Ah",
+        "442 × 350 × 177 mm enclosure; approximately 26 kg",
+        "100 A maximum charge / discharge current; up to 15 parallel units"
       ],
       "applications": [
-        "Home solar storage",
-        "Small off-grid systems",
-        "Selected backup loads"
+        "Smaller 25.6 V solar battery banks",
+        "Indoor racks with limited depth and handling space",
+        "Selected off-grid loads with a matched inverter and BMS interface"
       ],
       "image": {
         "src": "assets/catalog-storage-r24-rack-25v-100.jpg",
@@ -741,16 +741,16 @@
           "value": "−20 to +60 °C"
         }
       ],
-      "summary": "A 25.6 V rack battery for compatible solar storage systems. Its 200 Ah format, front access connections and local display support organized indoor installations where battery voltage and usable energy are selected separately.",
+      "summary": "A 25.6 V, 200 Ah rack battery with 5.12 kWh nominal energy. It doubles the nominal energy of the 25.6 V / 100 Ah unit while retaining the same listed 100 A maximum charge / discharge current. The 450 mm-deep enclosure weighs approximately 43 kg; use the larger capacity to plan stored energy rather than assuming twice the inverter output.",
       "features": [
-        "Built-in battery management",
-        "Front-access terminals and local display",
-        "Up to 15 units in parallel"
+        "5.12 kWh at 25.6 V, twice the energy of the 100 Ah variant",
+        "450 mm-deep enclosure; approximately 43 kg",
+        "100 A maximum current with RS485 / RS232 / CAN communication"
       ],
       "applications": [
-        "Home solar storage",
-        "Small off-grid systems",
-        "Selected backup loads"
+        "25.6 V battery banks requiring more energy per module",
+        "Existing compatible systems expanding stored energy",
+        "Indoor rack installations with allowance for a 43 kg module"
       ],
       "image": {
         "src": "assets/catalog-storage-r24-rack-25v-200.jpg",
@@ -852,16 +852,16 @@
           "value": ">6,000 cycles at 80% DOD, as stated in the supplier datasheet"
         }
       ],
-      "summary": "A standard rack-format module for organized indoor battery installations. The 4U enclosure brings together a local display, battery management and communication interfaces for compatible residential and off-grid solar storage systems.",
+      "summary": "A 51.2 V, 100 Ah battery with 5.12 kWh nominal energy in the specified 4U rack enclosure. It stores the same nominal energy as the 25.6 V / 200 Ah model but uses a different system voltage, so they are not interchangeable. Confirm the 40–60 V-class inverter battery window, communication and rack support before selection.",
       "features": [
-        "Standard 19-inch rack format",
-        "Built-in BMS and local display",
-        "Up to 15 parallel units"
+        "5.12 kWh nominal energy at 51.2 V / 100 Ah",
+        "4U, 19-inch rack format; 442 × 431 × 177 mm",
+        "100 A maximum charge / discharge current; up to 15 parallel units"
       ],
       "applications": [
-        "Residential solar storage",
-        "PV off-grid backup",
-        "Island power systems"
+        "51.2 V residential solar battery banks",
+        "Organized indoor 19-inch rack installations",
+        "Off-grid or selected-load systems using a compatible low-voltage inverter"
       ],
       "image": {
         "src": "assets/catalog-storage-rack-5kwh-clean.jpg",
@@ -963,16 +963,16 @@
           "value": "−20 to +60 °C"
         }
       ],
-      "summary": "A 51.2 V rack battery for compatible solar storage systems. Its 200 Ah format, front access connections and local display support organized indoor installations where battery voltage and usable energy are selected separately.",
+      "summary": "A 51.2 V, 200 Ah rack battery providing 10.24 kWh nominal energy. Relative to the 51.2 V / 100 Ah unit, it doubles energy per module and raises the listed maximum charge / discharge current to 150 A. Its approximately 82 kg weight and 550 mm depth make rack loading, handling and inverter current coordination part of the selection.",
       "features": [
-        "Built-in battery management",
-        "Front-access terminals and local display",
-        "Up to 15 units in parallel"
+        "10.24 kWh nominal energy at 51.2 V / 200 Ah",
+        "150 A maximum charge / discharge current",
+        "442 × 550 × 244 mm enclosure; approximately 82 kg"
       ],
       "applications": [
-        "Home solar storage",
-        "Small off-grid systems",
-        "Selected backup loads"
+        "Higher-capacity 51.2 V solar battery banks",
+        "Indoor projects seeking fewer, larger battery modules",
+        "Selected-load systems with verified rack and battery-current capacity"
       ],
       "image": {
         "src": "assets/catalog-storage-r24-rack-51v-200.jpg",
@@ -1066,16 +1066,16 @@
           "value": "0 to +35 °C"
         }
       ],
-      "summary": "A modular high-voltage battery stack for compatible HV solar inverters. 4 series-connected modules provide 20.48 kWh nominal energy, with a separate top control unit and a floor-standing arrangement for organized installation.",
+      "summary": "A four-module high-voltage battery stack with 20.48 kWh nominal energy, 16.38 kWh supplier-stated usable energy and a 204.8 V nominal system voltage. It is the shortest HV stack in this selection at 849 mm. Check the inverter battery voltage window and CAN compatibility; the top control unit is a battery controller, not an AC inverter.",
       "features": [
-        "4 battery modules in series",
-        "Separate high-voltage control unit",
-        "CAN communication"
+        "Four series-connected modules; 20.48 kWh nominal energy",
+        "204.8 V nominal system voltage with CAN communication",
+        "849 mm-high stack; 207 kg listed system weight"
       ],
       "applications": [
-        "Residential HV solar storage",
-        "Larger property backup",
-        "Small commercial energy storage"
+        "Compatible HV residential solar-storage systems",
+        "Floor-standing installations with limited stack height",
+        "Selected-load storage sized around 16.38 kWh stated usable energy"
       ],
       "image": {
         "src": "assets/catalog-storage-r24-hv-family.jpg",
@@ -1169,16 +1169,16 @@
           "value": "0 to +35 °C"
         }
       ],
-      "summary": "A modular high-voltage battery stack for compatible HV solar inverters. 6 series-connected modules provide 30.72 kWh nominal energy, with a separate top control unit and a floor-standing arrangement for organized installation.",
+      "summary": "A six-module HV stack supplying 30.72 kWh nominal energy and 24.58 kWh supplier-stated usable energy. Adding modules increases both stored energy and nominal system voltage to 307.2 V compared with the four-module version. Confirm the inverter supports this exact stack configuration and provide access for a 1,151 mm-high, 298.2 kg assembly.",
       "features": [
-        "6 battery modules in series",
-        "Separate high-voltage control unit",
-        "CAN communication"
+        "Six series-connected modules; 30.72 kWh nominal energy",
+        "307.2 V nominal voltage; 50 A recommended charge / discharge current",
+        "1,151 mm-high stack; 298.2 kg listed system weight"
       ],
       "applications": [
-        "Residential HV solar storage",
-        "Larger property backup",
-        "Small commercial energy storage"
+        "HV solar-storage projects between the four- and eight-module sizes",
+        "Larger properties using a compatible HV inverter",
+        "Floor-standing systems planned around 24.58 kWh stated usable energy"
       ],
       "image": {
         "src": "assets/catalog-storage-r24-hv-family.jpg",
@@ -1272,16 +1272,16 @@
           "value": "0 to +35 °C"
         }
       ],
-      "summary": "A modular high-voltage battery stack for compatible HV solar inverters. 8 series-connected modules provide 40.96 kWh nominal energy, with a separate top control unit and a floor-standing arrangement for organized installation.",
+      "summary": "An eight-module HV battery stack with 40.96 kWh nominal energy, 32.77 kWh supplier-stated usable energy and 409.6 V nominal voltage. This is the largest stack in the listed family, with the same 50 A recommended charge / discharge current as the smaller configurations. Review inverter voltage compatibility, floor support and the 1,453 mm installation height.",
       "features": [
-        "8 battery modules in series",
-        "Separate high-voltage control unit",
-        "CAN communication"
+        "Eight series-connected modules; 40.96 kWh nominal energy",
+        "409.6 V nominal voltage with a separate HV control unit",
+        "1,453 mm-high stack; 389.4 kg listed system weight"
       ],
       "applications": [
-        "Residential HV solar storage",
-        "Larger property backup",
-        "Small commercial energy storage"
+        "Higher-energy HV residential or small commercial storage",
+        "Projects using an inverter approved for the eight-module stack",
+        "Floor-standing installations with sufficient structural capacity and service access"
       ],
       "image": {
         "src": "assets/catalog-storage-r24-hv-family.jpg",

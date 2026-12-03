@@ -89,9 +89,9 @@
       ],
       "summary": "440 Wp full-black dual-glass module at 22.0% efficiency and 21.0 kg. Suits residential and smaller commercial roofs where appearance matters alongside output.",
       "features": [
-        "Full-black frame and cell appearance",
-        "N-type i-TOPCon cell technology",
-        "Dual-glass construction"
+        "440 Wp at 22.0% efficiency in a full-black finish",
+        "1,762 × 1,134 mm dual-glass body weighing 21.0 kg",
+        "52.2 V open-circuit rating for model-specific string calculations"
       ],
       "applications": [
         "Residential rooftops",
@@ -200,9 +200,9 @@
       ],
       "summary": "450 Wp full-black dual-glass module at 22.5% efficiency and 21.0 kg. Same 1,762 × 1,134 mm body as the 440 W variant, with 10 Wp more per module.",
       "features": [
-        "Full-black frame and cell appearance",
-        "N-type i-TOPCon cell technology",
-        "Dual-glass construction"
+        "450 Wp at 22.5% efficiency in the same full-black format",
+        "10 Wp more than the 440 W version without increasing module dimensions",
+        "52.9 V open-circuit rating; recheck cold-weather string voltage"
       ],
       "applications": [
         "Residential rooftops",
@@ -311,9 +311,9 @@
       ],
       "summary": "440 Wp black-frame n-type module at 22.0% efficiency and 21.0 kg. A 144-cell 1,762 × 1,134 mm format for roofs where handling and layout drive the choice.",
       "features": [
-        "Compact rooftop module format",
-        "N-type i-TOPCon cell technology",
-        "Dual-glass construction"
+        "440 Wp n-type i-TOPCon module with a black frame",
+        "144-cell dual-glass format; 21.0 kg listed weight",
+        "10.01 A maximum-power current for inverter input matching"
       ],
       "applications": [
         "Residential rooftops",
@@ -422,9 +422,9 @@
       ],
       "summary": "460 Wp black-frame n-type module at 23.0% efficiency and 21.0 kg. Same 1,762 × 1,134 mm body as the 440 W variant, 20 Wp more per module.",
       "features": [
-        "Compact rooftop module format",
-        "N-type i-TOPCon cell technology",
-        "Dual-glass construction"
+        "460 Wp at 23.0% efficiency with a black frame",
+        "20 Wp more than the 440 W version in the same 1,762 × 1,134 mm body",
+        "53.8 V open-circuit rating and 10.14 A maximum-power current"
       ],
       "applications": [
         "Residential rooftops",
@@ -533,9 +533,9 @@
       ],
       "summary": "430 Wp clear-black bifacial module with 21.5% front-side efficiency and 80 ± 5% bifaciality. Rear-side gain depends on mounting height, albedo and row spacing.",
       "features": [
-        "Bifacial n-type i-TOPCon cells",
-        "Clear-black dual-glass design",
-        "Compact rooftop module format"
+        "430 Wp front-side STC output at 21.5% efficiency",
+        "Clear-black dual-glass format with 80 ± 5% power bifaciality",
+        "43.2 V and 9.96 A at maximum power; rear gain is site-dependent"
       ],
       "applications": [
         "Elevated rooftop arrays",
@@ -644,9 +644,9 @@
       ],
       "summary": "450 Wp clear-black bifacial module with 22.5% front-side efficiency and 80 ± 5% bifaciality. Same 144-cell body as the 430 W variant, 20 Wp more front power.",
       "features": [
-        "Bifacial n-type i-TOPCon cells",
-        "Clear-black dual-glass design",
-        "Compact rooftop module format"
+        "450 Wp front-side output, 20 Wp above the 430 W version",
+        "22.5% front-side efficiency in the same 144-cell body",
+        "80 ± 5% power bifaciality; assess rear light separately from front STC power"
       ],
       "applications": [
         "Elevated rooftop arrays",
@@ -755,9 +755,9 @@
       ],
       "summary": "500 Wp 108-cell commercial module at 22.5% efficiency, 15.03 A Imp and 23.5 kg over 1,961 mm. Check inverter input-current limits and roof structure together.",
       "features": [
-        "N-type i-TOPCon cell technology",
-        "108-cell dual-glass format",
-        "Black anodized aluminium frame"
+        "500 Wp, 108-cell n-type module at 22.5% efficiency",
+        "1,961 × 1,134 mm dual-glass body weighing 23.5 kg",
+        "15.03 A maximum-power current; check inverter current limits"
       ],
       "applications": [
         "Warehouses",
@@ -866,9 +866,9 @@
       ],
       "summary": "505 Wp 108-cell commercial module at 22.7% efficiency, 15.09 A Imp and 23.5 kg. Same 1,961 × 1,134 mm body as the 500 W variant with slightly higher current.",
       "features": [
-        "N-type i-TOPCon cell technology",
-        "108-cell dual-glass format",
-        "Black anodized aluminium frame"
+        "505 Wp at 22.7% efficiency in the same commercial body",
+        "5 Wp more than the 500 W version at the same listed 23.5 kg weight",
+        "15.09 A maximum-power current and 40.3 V open-circuit rating"
       ],
       "applications": [
         "Warehouses",

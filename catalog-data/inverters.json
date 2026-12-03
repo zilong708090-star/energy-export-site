@@ -87,16 +87,16 @@
           "value": "−40 to +60 °C; derating above +45 °C"
         }
       ],
-      "summary": "A compact conversion platform for battery-backed solar supply where grid connection is limited. Plan selected loads, battery capacity and PV string voltage together before defining the final installation.",
+      "summary": "A 5 kW, 230 V single-phase inverter for off-grid solar and selected-load supply using a 40–60 V battery. Two MPPT trackers and an 8 kW maximum PV input distinguish its array sizing from the 8.8 kW version. Coordinate the 120 A maximum battery current with the BMS and cabling; grid and generator inputs do not remove the need for a defined transfer and protection design.",
       "features": [
-        "Dedicated grid and generator inputs",
-        "Lithium-ion or lead-acid battery support",
-        "Wi-Fi / Bluetooth, RS485 and CAN interfaces"
+        "5 kW rated AC output at 230 V single phase",
+        "Two MPPT trackers with 8 kW maximum PV input",
+        "40–60 V battery interface; 120 A maximum charge / discharge current"
       ],
       "applications": [
-        "Remote homes",
-        "Farm buildings",
-        "Selected-load backup"
+        "Remote homes with a defined 5 kW load envelope",
+        "Smaller farm buildings with battery-backed solar",
+        "Selected-load systems combining PV, battery and an optional generator"
       ],
       "image": {
         "src": "assets/catalog-inverter-off-grid.jpg",
@@ -205,16 +205,16 @@
           "value": "−40 to +60 °C; derating above +45 °C"
         }
       ],
-      "summary": "A higher-output off-grid configuration for larger selected-load systems. Review motor starting, PV string design and battery discharge limits before matching the inverter to a remote property.",
+      "summary": "An 8.8 kW off-grid inverter for larger 230 V single-phase load groups. Compared with the 5 kW version, maximum PV input rises to 14.08 kW and maximum battery charge / discharge current to 190 A, while the battery range remains 40–60 V. Check motor starting, BMS limits and cable sizing against the actual operating profile.",
       "features": [
-        "Dedicated grid and generator inputs",
-        "Lithium-ion or lead-acid battery support",
-        "Wi-Fi / Bluetooth, RS485 and CAN interfaces"
+        "8.8 kW rated output for 230 V single-phase systems",
+        "Two MPPT trackers; 14.08 kW maximum PV input",
+        "40–60 V battery interface with a 190 A maximum current"
       ],
       "applications": [
-        "Remote homes",
-        "Farm buildings",
-        "Selected-load backup"
+        "Larger off-grid properties using single-phase distribution",
+        "Farm load groups requiring more output than the 5 kW model",
+        "Solar-battery systems with a suitably rated battery bank and generator interface"
       ],
       "image": {
         "src": "assets/catalog-inverter-off-grid.jpg",
@@ -323,16 +323,16 @@
           "value": "−40 to +60 °C; derating above +45 °C"
         }
       ],
-      "summary": "A smaller hybrid configuration for single-phase properties with defined essential loads. Coordinate the battery, solar array and transfer design around the load profile rather than oversizing every component.",
+      "summary": "A 3.6 kW hybrid inverter for 220 / 230 V single-phase properties using a 40–60 V battery. The two MPPT trackers accept up to 5.76 kW of listed PV input, with a 90 A maximum battery charge / discharge current. It is the lower-output single-phase option in this range; size essential loads and storage independently of the PV array rating.",
       "features": [
-        "AC coupling for existing solar systems",
-        "Six scheduled battery charging / discharging periods",
-        "Supports energy storage from a diesel generator"
+        "3.6 kW single-phase hybrid conversion",
+        "Two MPPT trackers; 5.76 kW maximum PV input",
+        "90 A maximum battery current with six scheduled operating periods"
       ],
       "applications": [
-        "Residential rooftops",
-        "Small retail premises",
-        "Single-phase backup systems"
+        "Smaller single-phase homes with selected essential loads",
+        "Small retail sites planning solar self-consumption",
+        "Battery retrofit projects within the 3.6 kW AC rating"
       ],
       "image": {
         "src": "assets/catalog-inverter-single-phase.jpg",
@@ -441,16 +441,16 @@
           "value": "−40 to +60 °C; derating above +45 °C"
         }
       ],
-      "summary": "Combine rooftop generation, a low-voltage battery and single-phase site loads in one hybrid platform. A practical starting point for homes and smaller commercial sites seeking flexible energy use.",
+      "summary": "A 6 kW hybrid inverter combining single-phase site loads, rooftop PV and a 40–60 V battery. It retains two MPPT trackers like the 3.6 kW model but raises the listed PV input limit to 9.6 kW and maximum battery current to 135 A. Use the higher AC rating where the load assessment supports it, with separate checks for battery discharge and backup transfer operation.",
       "features": [
-        "AC coupling for existing solar systems",
-        "Six scheduled battery charging / discharging periods",
-        "Supports energy storage from a diesel generator"
+        "6 kW rated input / output at 220 / 230 V single phase",
+        "Two MPPT trackers; 9.6 kW maximum PV input",
+        "135 A maximum battery current with AC-coupling support"
       ],
       "applications": [
-        "Residential rooftops",
-        "Small retail premises",
-        "Single-phase backup systems"
+        "Single-phase homes needing a larger AC conversion stage",
+        "Small commercial solar-storage projects",
+        "Existing PV installations considering a compatible low-voltage battery retrofit"
       ],
       "image": {
         "src": "assets/catalog-inverter-single-phase.jpg",
@@ -559,16 +559,16 @@
           "value": "Intelligent air cooling"
         }
       ],
-      "summary": "A three-phase low-voltage battery configuration for smaller commercial and agricultural properties. Check phase distribution and selected-load priorities when planning solar self-consumption and battery-backed operating modes.",
+      "summary": "An 8 kW three-phase hybrid inverter for 220 / 380 V or 230 / 400 V properties with a 40–60 V battery. Two MPPT trackers support a listed 12.8 kW maximum PV input, while battery charge / discharge current is limited to 190 A. Review phase loading and the exact unbalanced-output limits rather than treating the total rating as available on any one phase.",
       "features": [
-        "Three-phase unbalanced output support",
-        "AC coupling for solar retrofit projects",
-        "Six scheduled battery charging / discharging periods"
+        "8 kW three-phase hybrid conversion with low-voltage batteries",
+        "Two MPPT trackers; 12.8 kW maximum PV input",
+        "40–60 V battery range and 190 A maximum charge / discharge current"
       ],
       "applications": [
-        "Commercial premises",
-        "Three-phase homes",
-        "Agricultural facilities"
+        "Smaller three-phase commercial premises",
+        "Three-phase homes planning solar self-consumption",
+        "Agricultural properties with a measured phase-by-phase load profile"
       ],
       "image": {
         "src": "assets/catalog-inverter-three-phase.jpg",
@@ -677,16 +677,16 @@
           "value": "Intelligent air cooling"
         }
       ],
-      "summary": "A low-voltage battery hybrid platform for three-phase properties. Coordinate solar production, battery scheduling and the distribution of site loads to build an installation around real operating requirements and priorities.",
+      "summary": "A 12 kW three-phase hybrid platform using a 40–60 V battery and two MPPT trackers. It increases maximum PV input to 19.2 kW and maximum battery current to 240 A compared with the 8 kW model. The larger AC stage requires a battery bank, BMS and conductors that can support the intended duty; confirm phase limits and transfer arrangements for backup use.",
       "features": [
-        "Three-phase unbalanced output support",
-        "AC coupling for solar retrofit projects",
-        "Six scheduled battery charging / discharging periods"
+        "12 kW rated three-phase AC input / output",
+        "Two MPPT trackers; 19.2 kW maximum PV input",
+        "240 A maximum battery current with scheduled charging and discharging"
       ],
       "applications": [
-        "Commercial premises",
-        "Three-phase homes",
-        "Agricultural facilities"
+        "Three-phase properties needing more output than the 8 kW model",
+        "Commercial and farm solar-storage coordination",
+        "Low-voltage battery installations with verified current and phase capacity"
       ],
       "image": {
         "src": "assets/catalog-inverter-three-phase.jpg",
@@ -799,16 +799,16 @@
           "value": "Intelligent air cooling"
         }
       ],
-      "summary": "An entry commercial high-voltage hybrid configuration for site-level solar and storage coordination. Define the battery communication, transfer arrangement and operating strategy before finalizing the complete system.",
+      "summary": "A 30 kW three-phase hybrid inverter with two 160–800 V battery inputs and three MPPT trackers. The listed PV input limit is 48 kW; each battery input has a 50 A charge / discharge limit. Compared with the 50 kW model, this version uses fewer PV tracker groups. Select battery voltage, communication and the operating strategy before specifying a complete commercial system.",
       "features": [
-        "Two high-voltage battery inputs",
-        "AC coupling for solar retrofit projects",
-        "Six scheduled battery charging / discharging periods"
+        "30 kW AC rating with three MPPT trackers",
+        "48 kW maximum PV input; 150–850 V MPPT range",
+        "Two 160–800 V battery inputs, each limited to 50 A"
       ],
       "applications": [
-        "Industrial facilities",
-        "Commercial buildings",
-        "Solar-storage projects"
+        "Commercial sites selecting a 30 kW hybrid conversion stage",
+        "Solar retrofits using compatible high-voltage batteries",
+        "Industrial systems with three planned PV tracker groups"
       ],
       "image": {
         "src": "assets/catalog-inverter-commercial-hybrid.jpg",
@@ -915,16 +915,16 @@
           "value": "Intelligent air cooling"
         }
       ],
-      "summary": "A three-phase hybrid platform for larger sites using high-voltage batteries. Bring solar conversion and storage control together while checking the complete electrical architecture, protection design and backup strategy for each project.",
+      "summary": "A 50 kW three-phase hybrid inverter with four MPPT trackers and up to 80 kW of listed PV input. It uses the same two 160–800 V battery inputs and 50 + 50 A current limit as the 30 kW model, so battery voltage and current still determine available battery-side power. Plan the AC distribution, transfer equipment and protection system for the actual site duty.",
       "features": [
-        "Two high-voltage battery inputs",
-        "AC coupling for solar retrofit projects",
-        "Six scheduled battery charging / discharging periods"
+        "50 kW AC rating with four MPPT trackers",
+        "80 kW maximum PV input across four tracker groups",
+        "Two HV battery inputs; 160–800 V and 50 + 50 A limits"
       ],
       "applications": [
-        "Industrial facilities",
-        "Commercial buildings",
-        "Solar-storage projects"
+        "Larger commercial sites requiring a 50 kW hybrid stage",
+        "Industrial rooftops with four independently planned PV groups",
+        "HV solar-storage systems with an engineered battery and AC interface"
       ],
       "image": {
         "src": "assets/catalog-inverter-commercial-hybrid.jpg",
@@ -1019,16 +1019,16 @@
           "value": "RS485 / RS232"
         }
       ],
-      "summary": "A compact three-phase string inverter for smaller commercial rooftop arrays. Use its two trackers to organize the array layout, with grid-tied production rather than outage backup as the primary purpose.",
+      "summary": "A 20 kW three-phase grid-tied inverter for smaller commercial rooftop arrays. Its two MPPT trackers each accept two listed strings, with a 26 kW maximum PV input and 200–1,000 V MPPT range. Select it for daytime grid-connected generation; outage backup and battery charging require separate equipment and system design.",
       "features": [
-        "Two independent MPPT trackers",
-        "Integrated anti-islanding protection",
-        "Intelligent air cooling"
+        "20 kW rated AC output; 26 kW maximum PV input",
+        "Two MPPT trackers with two strings per tracker",
+        "20 kg enclosure with integrated anti-islanding protection"
       ],
       "applications": [
-        "Shops and offices",
-        "Small warehouses",
-        "Agricultural rooftops"
+        "Shops and offices planning smaller grid-connected arrays",
+        "Agricultural rooftops with two PV tracker groups",
+        "Commercial sites using a separate storage or backup architecture"
       ],
       "image": {
         "src": "assets/catalog-inverter-r24-string-20.jpg",
@@ -1130,16 +1130,16 @@
           "value": "Intelligent air cooling"
         }
       ],
-      "summary": "A three-tracker string configuration for grid-connected commercial rooftops. It converts daytime solar generation without battery-backup functionality; electrical string design and local connection requirements remain project-specific.",
+      "summary": "A 40 kW three-phase string inverter with three MPPT trackers and three listed strings per tracker. Its 52 kW maximum PV input makes it a different array configuration from the four-tracker 50 kW model. Check the string voltage and current limits for each roof section; the inverter is for grid-tied generation and does not provide standalone battery backup.",
       "features": [
-        "Four independent MPPT trackers",
-        "Integrated anti-islanding protection",
-        "Optional string monitoring and anti-PID functions"
+        "40 kW rated AC output; 52 kW maximum PV input",
+        "Three independent MPPT trackers with three strings per tracker",
+        "200–1,000 V MPPT range and intelligent air cooling"
       ],
       "applications": [
-        "Commercial rooftops",
-        "Factory rooftops",
-        "Ground-mounted PV arrays"
+        "Commercial rooftops divided into three PV tracker groups",
+        "Factory arrays designed around a 40 kW AC connection",
+        "Grid-connected PV with separately configured energy storage"
       ],
       "image": {
         "src": "assets/catalog-inverter-grid.jpg",
@@ -1248,16 +1248,16 @@
           "value": "Intelligent air cooling"
         }
       ],
-      "summary": "Convert larger rooftop or ground-mounted solar arrays into grid-connected three-phase power. Multiple trackers support different array sections; this string inverter is not a standalone battery-backup system for grid outages.",
+      "summary": "A 50 kW three-phase string inverter with four MPPT trackers and a 65 kW maximum PV input. It offers one more tracker group than the 40 kW version in the same listed enclosure dimensions. Use the additional tracker to organize electrically compatible array sections, while checking each input limit and the local grid-connection design.",
       "features": [
-        "Four independent MPPT trackers",
-        "Integrated anti-islanding protection",
-        "Optional string monitoring and anti-PID functions"
+        "50 kW rated AC output; 65 kW maximum PV input",
+        "Four MPPT trackers with three listed strings per tracker",
+        "434 × 570 × 243 mm enclosure; 39 kg listed weight"
       ],
       "applications": [
-        "Commercial rooftops",
-        "Factory rooftops",
-        "Ground-mounted PV arrays"
+        "Factory rooftops with four planned tracker groups",
+        "Larger commercial arrays using a 50 kW AC stage",
+        "Ground-mounted grid-tied arrays with independent string design"
       ],
       "image": {
         "src": "assets/catalog-inverter-grid.jpg",
@@ -1358,16 +1358,16 @@
           "value": "RS485 / RS232"
         }
       ],
-      "summary": "A six-tracker configuration for extensive factory roofs and larger ground-mounted arrays. Review string grouping, cable routing and grid connection studies as part of the plant design, not as separate afterthoughts.",
+      "summary": "A 100 kW industrial string inverter for extensive factory roofs or ground-mounted arrays. Six MPPT trackers, a 150 kW maximum PV input and a 40 A input-current limit per tracker define the array design. Its 200–850 V MPPT range differs from the smaller string units, so verify module current, cold-weather string voltage and cable routing for this exact model.",
       "features": [
-        "Six independent MPPT trackers",
-        "Type II DC and AC surge protection",
-        "Intelligent air cooling"
+        "100 kW rated AC output; 150 kW maximum PV input",
+        "Six MPPT trackers with a 40 A input-current limit per tracker",
+        "200–850 V MPPT window with Type II DC and AC surge protection"
       ],
       "applications": [
-        "Industrial rooftops",
-        "Large commercial arrays",
-        "Ground-mounted PV"
+        "Extensive industrial rooftops with six PV tracker groups",
+        "Larger ground-mounted grid-connected arrays",
+        "Commercial plants planning a 100 kW AC conversion stage"
       ],
       "image": {
         "src": "assets/catalog-inverter-r24-string-100.jpg",
@@ -1465,16 +1465,16 @@
           "value": "Wi-Fi"
         }
       ],
-      "summary": "A module-level conversion option for small grid-connected arrays and balcony systems. Independent tracking helps manage two module inputs, while grid connection and export rules require local review.",
+      "summary": "An 800 W microinverter with two independent MPPT inputs, intended for one module per input in the listed configuration. The supplier recommends 210–560 W modules and limits input current to 13 A per channel. This differs from the four-input 2 kW unit: check module current and cold-weather open-circuit voltage as well as local grid and export rules.",
       "features": [
-        "Two independent MPPT inputs",
-        "Natural cooling",
-        "Module-level monitoring"
+        "800 W total rated AC output across two MPPT inputs",
+        "210–560 W recommended module power per input; 13 A per channel",
+        "60 V maximum PV input with Wi-Fi module-level monitoring"
       ],
       "applications": [
-        "Balcony PV",
-        "Small rooftops",
-        "Distributed arrays"
+        "Two-module balcony systems where local connection rules permit",
+        "Small grid-connected rooftops using separate module tracking",
+        "Distributed arrays with modules matched to the 13 A input limit"
       ],
       "image": {
         "src": "assets/catalog-inverter-r24-micro-800.jpg",
@@ -1484,7 +1484,7 @@
       },
       "source": {
         "title": "Deye — official Module-level microinverters technical reference",
-        "url": "https://www.deyeinverter.com/product/microinverter-1/SUNM60-80-100G3EUQ0-6001000W-Single-Phase-2-MPPT-Micro-Inverter.html",
+        "url": "https://www.deyeinverter.com/product/microinverter-1/sunm60-80-100g4euq0-487.html",
         "model": "SUN-M80G4-EU-Q0",
         "checked": "2026-10-15"
       },
@@ -1572,16 +1572,16 @@
           "value": "Wi-Fi"
         }
       ],
-      "summary": "A four-input microinverter configuration for distributed rooftops using separate module-level tracking. It offers a different array architecture from centralized string conversion, without providing standalone battery backup.",
+      "summary": "A 2 kW microinverter with four independent MPPT inputs, intended for one module per input in the listed configuration. The recommended module range is 210–700 W per channel, with an 18 A input-current limit. Compared with the 800 W two-input unit, it serves more modules from one inverter; the AC rating is the total for the unit, not per input.",
       "features": [
-        "Four independent MPPT inputs",
-        "Natural cooling",
-        "Module-level monitoring"
+        "2,000 W total rated AC output across four MPPT inputs",
+        "210–700 W recommended module power per input; 18 A per channel",
+        "60 V maximum PV input with natural cooling and Wi-Fi monitoring"
       ],
       "applications": [
-        "Residential roofs",
-        "Distributed PV",
-        "Multi-orientation arrays"
+        "Four-module groups on distributed residential rooftops",
+        "Arrays using independent tracking for differently oriented modules",
+        "Grid-connected systems with a separately designed backup solution"
       ],
       "image": {
         "src": "assets/catalog-inverter-r24-micro-2000.jpg",

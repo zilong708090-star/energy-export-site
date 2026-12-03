@@ -1,6 +1,20 @@
-# Shandong Lantian Energy Technology Co., Ltd. — Release 37
+# Shandong Lantian Energy Technology Co., Ltd. — SEO maintenance, 2026-12-03
 
 Public website: https://www.photovoltaicpanels.com.cn/
+
+## Current SEO build and verification
+
+The 2026-12-03 SEO maintenance preserves the existing GitHub Pages hosting, custom domain, HTTPS, design, contact links and analytics implementation. The release notes below are historical; the Release 37 analytics-paused description was superseded by later owner-approved commits. Read the current analytics source before making any future measurement change.
+
+The 50 quotation-reference detail pages use `ItemPage` and `BreadcrumbList` rather than incomplete `Product` rich-result markup. There are no public prices or customer ratings in the catalogue, and this change does not invent either. Model names, source specifications and photographs remain in static HTML. It removes an inapplicable rich-result eligibility error; it does not promise product shopping snippets or Google indexing.
+
+Thirty-four product summaries and feature/application lists now describe model-specific differences using their existing technical data. The 40 kW string-inverter feature list has three MPPTs, matching its specification table. The microinverter comparison guide distinguishes two- and four-input models, corrects DC/shading/storage generalizations, and retains its original publication date with a 2026-12-03 correction date. The 800 W Q0 source URL now uses the current official G4 page without changing its technical revision.
+
+Use `node scripts/build-site.mjs` for a complete build. It runs catalogue generation, the existing Python WebP/metadata pass, sitemap synchronization and catalogue/SEO checks in order. Python needs Pillow; set `PYTHON` to an installed interpreter when necessary. CSS, JS and analytics are not regenerated or reconfigured.
+
+`scripts/build-sitemap.mjs` discovers all canonical content HTML automatically, excludes compatibility redirects and noindex pages, and synchronizes `sitemap.xml`, `sitemap-main.xml` and `sitemap_index.xml`. The submitted primary map remains `sitemap-main.xml`. `catalog-data/seo-pages.json` records content fingerprints and dates: significant content changes update `lastmod`, while cache versions and image-compression metadata do not. New articles must have a correct self-canonical and crawlable HTML links; no hard-coded article list needs editing. Do not delete the state file or replace all dates with today's date.
+
+Additional checks: `node scripts/check-sitemap.mjs` runs isolated discovery/date regression fixtures; `node scripts/build-sitemap.mjs --check` verifies the working maps without writing. Search Console submission is separate from deployment; Google decides when to crawl and index. Avoid repeatedly submitting unchanged URLs.
 
 ## Release 37 — remove analytics popup and floating preferences control
 

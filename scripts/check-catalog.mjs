@@ -15,6 +15,8 @@ const products=categories.flatMap(category=>{
   return data.items;
 });
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const structuredNodes=html=>[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+  .flatMap(match=>{const data=JSON.parse(match[1]);return data['@graph']||[data];});
 assert.equal(new Set(products.map(item=>item.id)).size,products.length,'Unique product IDs');
 for(const product of products){
   assert.ok(product.specs.length>=8,'A complete technical selection table: '+product.id);
@@ -37,12 +39,14 @@ for(const product of products){
     assert.ok(fs.existsSync(path.join(root,image.src)),'Image exists: '+image.src);
     if(image.caption) assert.ok(detail.includes(escape(image.caption)),'Image-family caption preserved: '+product.id);
   }
-  const structured=[...detail.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
-  assert.equal(structured.length,1,'Product structured data');
-  const data=JSON.parse(structured[0][1]);
-  assert.equal(data['@type'],'Product');
-  assert.equal(data.additionalProperty.length,product.specs.length);
-  assert.ok(!data.offers,'No invented price or availability');
+  const structured=structuredNodes(detail);
+  const data=structured.filter(node=>node['@type']==='ItemPage');
+  assert.equal(data.length,1,'One item page describes this quotation reference: '+product.id);
+  assert.equal(data[0].url,siteOrigin+'products/details/'+product.id+'.html');
+  assert.equal(data[0].name,product.name.replaceAll('&amp;','&'));
+  assert.equal(data[0].mainEntity.identifier,product.source.model.replaceAll('&amp;','&'));
+  assert.equal(structured.filter(node=>node['@type']==='BreadcrumbList').length,1,'Product breadcrumbs retained');
+  assert.ok(!structured.some(node=>node['@type']==='Product'||node.offers||node.review||node.aggregateRating),'Quotation references do not invent offers or emit incomplete Product snippets');
 }
 const homepage=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const integratedSlide=homepage.match(/<article class="hero__slide hero__slide--integrated[\s\S]*?<\/article>/)?.[0];
@@ -61,12 +65,15 @@ for(const id of ['industry-connections','project-execution','document-library'])
 for(const group of ['engagements','construction','documents']) assert.ok(!homepage.includes('data-photo-group="'+group+'"'),'Retired gallery absent from the image viewer: '+group);
 assert.ok(!homepage.includes('How should I read the document examples?')&&!homepage.includes('reference-media.css'),'Obsolete document FAQ and section-only stylesheet removed');
 assert.ok(!homeSection('dispatch').includes('document-ribbon')&&!homeSection('dispatch').includes('evidence-note'),'Marked dispatch note and ribbon removed');
-assert.ok(!homeSection('resources').includes('brief-download')&&!homeSection('resources').includes('<a '),'Removed resource action rows leave no invisible card links');
+assert.ok(!homeSection('resources').includes('brief-download'),'Removed download banner stays absent');
+for(const guide of ['storage-planning','hybrid-power','project-checklist','complete-solar-storage-system','microinverters-vs-string-inverters']) {
+  assert.ok(homeSection('resources').includes('href="resources/'+guide+'.html"'),'Buyer guide has a crawlable homepage link: '+guide);
+}
 const companyProfile=homepage.match(/<section class="company section"[\s\S]*?<\/section>/)?.[0];
 assert.ok(companyProfile,'Company profile stays in the requested homepage position');
 for(const heading of ['Integrated Energy Solutions.','Global Project Experience.','Capabilities Across','Products and Projects','Experience Across Markets','An International Presence,','Closer to Our Customers','Our Commitment']) assert.ok(companyProfile.includes(heading),'Owner-supplied profile heading: '+heading);
 assert.ok(companyProfile.includes('Founded in 2017')&&companyProfile.includes('more than 3,000 employees'),'Owner-provided founding year and employee scale');
-assert.ok(companyProfile.includes('company-factory-entrance-r29.jpg')&&companyProfile.includes('branding visualization'),'Company entrance provenance remains in the image alt text');
+assert.ok(/company-factory-entrance-r29\.(?:jpg|webp)/.test(companyProfile)&&companyProfile.includes('branding visualization'),'Company entrance provenance remains in the image alt text');
 for(const market of ['China','Southeast Asia','Middle East','Central Asia','Africa']) assert.ok(companyProfile.includes(market),'Owner-provided market: '+market);
 const identity=JSON.parse(fs.readFileSync(path.join(root,'catalog-data/categories.json'),'utf8'));
 const pageFor={storage:'energy-storage',inverters:'inverters',solar:'solar-modules',wind:'wind-turbines'};
@@ -76,7 +83,7 @@ for(const category of identity){
   assert.equal(cover?.category,category.id,'Homepage cover is a product of its own category');
   const card=homepage.match(new RegExp('<a class="product-card[^>]+data-product-category="'+category.id+'"[\\s\\S]*?<\\/a>'))?.[0];
   assert.ok(card,'Homepage category card: '+category.id);
-  assert.ok(card.includes('src="'+cover.image.src+'"'),'Homepage cover matches catalogue: '+category.id);
+  assert.ok([cover.image.src,cover.image.src.replace(/\.(?:jpe?g|png)$/i,'.webp')].some(src=>card.includes('src="'+src+'"')),'Homepage cover or its WebP derivative matches catalogue: '+category.id);
   assert.ok(card.includes('href="products/'+pageFor[category.id]+'.html"'),'Homepage category target: '+category.id);
   assert.ok(card.includes('data-cover-product="'+cover.id+'"'),'Homepage cover provenance: '+category.id);
 }
@@ -91,11 +98,10 @@ for(const file of files){
   assert.ok(!html.includes('https://zilong708090-star.github.io/energy-export-site/'),'No former project origin remains in active HTML: '+file);
   const canonical=html.match(/<link rel="canonical" href="([^"]+)"/);
   assert.ok(canonical?.[1].startsWith(siteOrigin),'Canonical uses the formal HTTPS origin: '+file);
-  for(const block of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)){
-    const schema=JSON.parse(block[1]);
+  for(const schema of structuredNodes(html)){
     if(schema.url) assert.ok(schema.url.startsWith(siteOrigin),'Structured URL uses formal origin: '+file);
     for(const value of schema.image||[]) assert.ok(value.startsWith(siteOrigin),'Structured image uses formal origin: '+file);
-    for(const item of schema.itemListElement||[]) assert.ok(item.url.startsWith(siteOrigin),'Structured catalogue item uses formal origin: '+file);
+    for(const item of schema.itemListElement||[]) assert.ok((item.url||item.item).startsWith(siteOrigin),'Structured list or breadcrumb item uses formal origin: '+file);
   }
   const header=html.match(/<header\b[\s\S]*?<\/header>/)?.[0];
   if(header){
@@ -131,7 +137,12 @@ for(const file of files){
 }
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 for(const match of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) assert.ok(match[1].startsWith(siteOrigin),'Every sitemap URL uses the formal HTTPS origin');
-assert.ok(fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Sitemap: '+siteOrigin+'sitemap.xml'),'Robots advertises the new sitemap');
+assert.equal(fs.readFileSync(path.join(root,'sitemap-main.xml'),'utf8'),sitemap,'Submitted and compatibility sitemaps stay identical');
+const sitemapIndex=fs.readFileSync(path.join(root,'sitemap_index.xml'),'utf8');
+assert.ok(sitemapIndex.includes('<loc>'+siteOrigin+'sitemap-main.xml</loc>'),'Index points to the submitted sitemap');
+const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
+assert.ok(robots.includes('Sitemap: '+siteOrigin+'sitemap_index.xml'),'Robots advertises the sitemap index');
+assert.ok(robots.includes('Sitemap: '+siteOrigin+'sitemap-main.xml'),'Robots advertises the current sitemap');
 for(const product of products) assert.ok(sitemap.includes('/products/details/'+product.id+'.html'),'Product URL in sitemap');
 for(const category of ['energy-storage','battery-modules','containerized-storage','inverters','solar-modules','wind-turbines']){
  const html=fs.readFileSync(path.join(root,'products',category+'.html'),'utf8');

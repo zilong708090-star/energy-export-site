@@ -20,7 +20,7 @@ Dimensions (W × H × D): 280.5 × 190 × 40 mm
 Weight: 3 kg
 Communication: Wi-Fi
 
-Technical source: https://www.deyeinverter.com/product/microinverter-1/SUNM60-80-100G3EUQ0-6001000W-Single-Phase-2-MPPT-Micro-Inverter.html
+Technical source: https://www.deyeinverter.com/product/microinverter-1/sunm60-80-100g4euq0-487.html
 
 Model-specific notes: Grid-connected only. Uses Q0 values, not the higher-current Q0-P revision. Dimensions exclude connectors and brackets.
 Image reference: SUN-M60/80/100G4-EU-Q0 family view; 800 W configuration.
