@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free commercial solar and battery storage sizing calculator. Estimate kWh storage, inverter kW and PV array kWp, view matched models and request a WhatsApp quote.">
+  <meta name="theme-color" content="#07111f">
+  <title>Commercial Solar &amp; Battery Storage Sizing Calculator | Shandong Lantian</title>
+  <link rel="canonical" href="https://www.photovoltaicpanels.com.cn/resources/sizing-calculator.html">
+  <link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png"><link rel="apple-touch-icon" href="../assets/favicon-180.png">
+  <meta property="og:title" content="Commercial Solar &amp; Battery Storage Sizing Calculator">
+  <meta property="og:description" content="Estimate preliminary battery capacity, inverter power and PV array size for factories, cold storage, hospitals, farms and off-grid sites.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.photovoltaicpanels.com.cn/resources/sizing-calculator.html">
+  <link rel="stylesheet" href="../styles.css?v=40.1">
+  <link rel="stylesheet" href="../header-solutions.css?v=40.1">
+  <script src="../app.js?v=40.1" defer></script>
+  <script src="../sizing-calculator.js?v=40.1" defer></script>
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Commercial Solar & Battery Storage Sizing Calculator","url":"https://www.photovoltaicpanels.com.cn/resources/sizing-calculator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Preliminary estimator for commercial battery storage capacity (kWh), inverter/PCS rated output (kW) and PV array power (kWp) with direct catalogue matching."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.photovoltaicpanels.com.cn/"}, {"@type": "ListItem", "position": 2, "name": "Buyer guides", "item": "https://www.photovoltaicpanels.com.cn/resources/index.html"}, {"@type": "ListItem", "position": 3, "name": "Sizing calculator", "item": "https://www.photovoltaicpanels.com.cn/resources/sizing-calculator.html"}]}</script></head>
+<body class="resource-page" id="top">
+  <!-- site-header:start -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="topline" aria-hidden="true"><div class="topline__track"><span>COMMERCIAL STORAGE · INVERTERS · SOLAR PV · WIND</span><i></i><span>50 REVIEWED CONFIGURATIONS</span><i></i><span>DIRECT B2B EXPORT QUOTATIONS ON WHATSAPP</span><i></i><span>COMMERCIAL STORAGE · INVERTERS · SOLAR PV · WIND</span><i></i><span>50 REVIEWED CONFIGURATIONS</span></div></div>
+  <header class="site-header site-header--nav">
+    <div class="shell nav-wrap">
+      <a class="brand" href="../index.html" aria-label="Shandong Lantian Home">
+        <span class="brand__descriptor"><strong>Shandong Lantian</strong><small>Energy Technology Co., Ltd.</small></span>
+      </a>
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="../products/energy-storage.html">Storage</a><a href="../products/inverters.html">Inverters</a><a href="../products/solar-modules.html">Solar PV</a><a href="../products/wind-turbines.html">Wind</a><a href="../resources/sizing-calculator.html" aria-current="page">Sizing Tool</a><a href="../resources/index.html">Guides</a>
+        <a class="site-nav__mobile-wa" href="https://wa.me/8615224220207?text=Hello%20Shandong%20Lantian%2C%20I%20would%20like%20to%20request%20a%20quotation%20for%20energy%20equipment." target="_blank" rel="noopener" data-wa-slot="mobile_menu">WhatsApp Quote (+86 152 2422 0207) ↗</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button--small button--bright nav-cta" href="https://wa.me/8615224220207?text=Hello%20Shandong%20Lantian%2C%20I%20would%20like%20to%20request%20a%20quotation%20for%20energy%20equipment." target="_blank" rel="noopener" data-wa-slot="header">WhatsApp Quote</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <!-- site-header:end -->
+
+  <main id="main">
+    <section class="resource-hero">
+      <div class="shell">
+        <div class="resource-hero__copy">
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="index.html">Buyer guides</a><span>/</span><span>Sizing calculator</span></nav>
+          <p class="eyebrow">Interactive planning tool</p>
+          <h1>Commercial Solar &amp; BESS<br><em>Sizing Calculator.</em></h1>
+          <p class="resource-hero__lede">Enter your critical site load, target backup duration and solar charging assumptions to get a preliminary kW / kWh sizing range, matching hardware from our 50-model catalogue, and a prefilled WhatsApp brief.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sizing-tool" id="sizing-calculator">
+      <div class="shell">
+        <div class="sizing-grid">
+          <form class="sizing-panel" id="sizing-form" novalidate>
+            <span class="story-label">STEP 01 · SITE INPUTS</span>
+            <h2 style="margin:8px 0 20px;font-size:26px;line-height:1.2">Describe your load &amp; operating goal</h2>
+
+            <div class="sizing-field">
+              <label for="calc-application">Primary site application</label>
+              <select id="calc-application" name="application">
+                <option value="Factory / Industrial plant">Factory / Industrial plant</option>
+                <option value="Supermarket / Cold storage">Supermarket / Cold storage</option>
+                <option value="Hospital / Medical centre">Hospital / Medical centre</option>
+                <option value="Hotel / Commercial building">Hotel / Commercial building</option>
+                <option value="Farm / Irrigation & pumping">Farm / Irrigation &amp; pumping</option>
+                <option value="Remote telecom / Off-grid microgrid">Remote telecom / Off-grid microgrid</option>
+                <option value="Residential / Small business (SME)">Residential / Small business (SME)</option>
+              </select>
+            </div>
+
+            <div class="sizing-field">
+              <label for="calc-load">Average critical load to support (kW)</label>
+              <input id="calc-load" name="loadKw" type="number" min="1" max="5000" step="1" value="50">
+              <small>Include running kW of essential machinery, chillers, lighting or controls.</small>
+            </div>
+
+            <div class="sizing-field">
+              <label for="calc-hours">Target backup or discharge duration (hours)</label>
+              <input id="calc-hours" name="hours" type="number" min="1" max="24" step="0.5" value="3.5">
+              <small>Typical commercial outage backup or evening peak-shaving window: 2–6 hours.</small>
+            </div>
+
+            <div class="sizing-field">
+              <label for="calc-phase">AC electrical supply &amp; phase</label>
+              <select id="calc-phase" name="phase">
+                <option value="three-phase">Three-phase (380/400 V AC)</option>
+                <option value="single-phase">Single-phase (220/230 V AC)</option>
+              </select>
+            </div>
+
+            <div class="sizing-field">
+              <label for="calc-solar">Include solar PV charging?</label>
+              <select id="calc-solar" name="includeSolar">
+                <option value="yes">Yes — pair with solar PV generation</option>
+                <option value="no">No — grid / generator charged storage only</option>
+              </select>
+            </div>
+
+            <div class="sizing-field" id="calc-sun-wrap">
+              <label for="calc-sun">Average peak sun hours per day (PSH)</label>
+              <input id="calc-sun" name="sunHours" type="number" min="2" max="7.5" step="0.5" value="4.5">
+              <small>Typical range: 3.5–4.5 (temperate) or 5.0–6.0 (Middle East / Africa / tropics).</small>
+            </div>
+
+            <div class="sizing-field">
+              <label for="calc-country">Destination country / region (optional)</label>
+              <input id="calc-country" name="country" type="text" placeholder="e.g. Nigeria, UAE, Kenya, Philippines, Chile" autocomplete="country-name">
+            </div>
+          </form>
+
+          <div class="sizing-panel sizing-panel--result" aria-live="polite">
+            <span class="story-label" style="color:var(--bright)">STEP 02 · PRELIMINARY ESTIMATE</span>
+            <h2 style="margin:8px 0 6px;font-size:26px;line-height:1.2;color:#fff">Recommended planning baseline</h2>
+            <p style="margin:0;font-size:13.5px;color:rgba(255,255,255,.76)">Calculated using 90% usable LFP DOD, 90% round-trip/conversion allowance and a 1.25× continuous-power headroom factor.</p>
+
+            <div class="sizing-metrics">
+              <div class="sizing-metric">
+                <span>NOMINAL STORAGE</span>
+                <strong id="out-kwh">216 kWh</strong>
+              </div>
+              <div class="sizing-metric">
+                <span>INVERTER / PCS POWER</span>
+                <strong id="out-kw">63 kW</strong>
+              </div>
+              <div class="sizing-metric">
+                <span>ESTIMATED SOLAR PV</span>
+                <strong id="out-pv">61 kWp</strong>
+              </div>
+            </div>
+
+            <div id="out-architecture-note" style="padding:14px 16px;background:rgba(186,255,74,.1);border:1px solid rgba(186,255,74,.32);font-size:13.5px;color:rgba(255,255,255,.9);line-height:1.6">
+              For ~216 kWh and 63 kW three-phase commercial demand, a 100 kW / 215 kWh or 125 kW / 261 kWh commercial storage cabinet is a natural starting point.
+            </div>
+
+            <h3 style="margin:22px 0 10px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--bright)">Matched catalogue references</h3>
+            <div class="sizing-matches" id="out-matches">
+              <div class="sizing-match">
+                <div><strong>100 kW / 215 kWh Liquid-Cooled Storage Cabinet</strong><span>Ref: HCESS1-100-215 · C&amp;I Cabinet (Battery + BMS + PCS + EMS)</span></div>
+                <a href="../products/details/storage-liquid-215kwh.html">View specs ↗</a>
+              </div>
+              <div class="sizing-match">
+                <div><strong>125 kW / 261 kWh Fully Liquid-Cooled Storage Cabinet</strong><span>Ref: HESS-261-2h · IP55 · Battery + PCS liquid cooling</span></div>
+                <a href="../products/details/storage-liquid-261kwh.html">View specs ↗</a>
+              </div>
+              <div class="sizing-match">
+                <div><strong>580 W Bifacial N-Type Solar Module</strong><span>Ref: JKM580N-72HL4-BDV · Approx. 105 modules for ~61 kWp</span></div>
+                <a href="../products/details/solar-bifacial-580w.html">View specs ↗</a>
+              </div>
+            </div>
+
+            <div class="home-hero__actions" style="margin-top:22px">
+              <a class="button button--bright" id="out-wa-link" href="https://wa.me/8615224220207?text=Hello%20Shandong%20Lantian%2C%20I%20used%20your%20sizing%20calculator%20for%20a%20Factory%20%2F%20Industrial%20plant%20(50%20kW%20load%2C%203.5%20h%20backup%2C%20three-phase%2C%20est.%20216%20kWh%20storage%2C%2061%20kWp%20PV).%20Please%20suggest%20models%20and%20quote." target="_blank" rel="noopener" data-wa-slot="calculator">Send This Sizing Brief on WhatsApp ↗</a>
+              <button class="button button--ghost-light" type="button" data-wa-qr-open>Scan QR on mobile</button>
+              <button class="button button--ghost-light" type="button" id="out-copy-brief">Copy Brief Text</button>
+            </div>
+            <p class="copy-feedback" id="out-copy-status" role="status" aria-live="polite"></p>
+
+            <p class="sizing-disclaimer">
+              <strong>Engineering notice:</strong> This tool provides a transparent early-stage estimate for budgeting and model shortlisting only. Motor/compressor inrush currents, site temperatures, grid export rules, transfer switchgear and local electrical codes must be verified in a formal engineering review before procurement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:#edf1f3;border-top:1px solid var(--line)">
+      <div class="shell">
+        <span class="story-label">HOW THE FORMULA WORKS</span>
+        <h2 class="display" style="margin-bottom:20px">Transparent engineering assumptions.</h2>
+        <div class="guides-grid">
+          <article class="guide-card">
+            <span class="guide-card__kicker">01 / NOMINAL BATTERY ENERGY</span>
+            <h3>Load × Hours ÷ (0.90 DOD × 0.90 η)</h3>
+            <p>Nameplate LFP energy is not 100% deliverable at the AC load. Dividing by usable depth of discharge and inverter conversion efficiency avoids undersizing backup duration.</p>
+          </article>
+          <article class="guide-card">
+            <span class="guide-card__kicker">02 / INVERTER OR PCS RATING</span>
+            <h3>Critical Load × 1.25 Headroom</h3>
+            <p>A 25% continuous margin accounts for load overlap and ambient derating. Sites with large motors, pumps or chillers may require higher surge verification.</p>
+          </article>
+          <article class="guide-card">
+            <span class="guide-card__kicker">03 / SOLAR PV RECHARGE ARRAY</span>
+            <h3>Battery Energy ÷ (PSH × 0.78 PR)</h3>
+            <p>When solar recharging is selected, the PV array estimate applies a 0.78 performance ratio for heat, dust, wiring and inverter losses so the battery can recover between events.</p>
+          </article>
+        </div>
+        <p class="resource-more"><a class="text-link text-link--dark" href="complete-solar-storage-system.html">Read the full step-by-step sizing guide <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- site-footer:start -->
+  <footer class="footer site-footer" id="footer">
+    <div class="shell">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <div class="brand brand--footer">
+            <span class="brand__descriptor"><strong>Shandong Lantian</strong><small>Energy Technology Co., Ltd.</small></span>
+          </div>
+          <p class="site-footer__summary">Commercial &amp; industrial battery storage cabinets, LFP battery modules, inverters, solar PV modules and wind turbines configured for global export projects.</p>
+          <div class="site-footer__wa-box">
+            <a class="button button--small button--bright" href="https://wa.me/8615224220207?text=Hello%20Shandong%20Lantian%2C%20I%20would%20like%20to%20discuss%20an%20energy%20equipment%20quotation." target="_blank" rel="noopener" data-wa-slot="footer">Chat on WhatsApp ↗</a>
+            <button class="button button--small button--ghost-light" type="button" data-copy-wa="+86 152 2422 0207" aria-label="Copy WhatsApp number +86 152 2422 0207">Copy +86 152 2422 0207</button>
+            <button class="button button--small button--ghost-light" type="button" data-wa-qr-open aria-label="Open WhatsApp QR code">Scan QR</button>
+          </div>
+          <p class="copy-feedback" data-copy-status role="status" aria-live="polite"></p>
+        </div>
+        <nav class="site-footer__col" aria-label="Equipment directories">
+          <h3>Equipment</h3>
+          <ul>
+            <li><a href="../products/index.html">Complete Catalogue (50)</a></li>
+            <li><a href="../products/energy-storage.html">Energy Storage Cabinets</a></li>
+            <li><a href="../products/battery-modules.html">LFP Battery Modules</a></li>
+            <li><a href="../products/containerized-storage.html">Containerized Battery Storage</a></li>
+            <li><a href="../products/inverters.html">Hybrid &amp; String Inverters</a></li>
+            <li><a href="../products/solar-modules.html">Solar PV Modules</a></li>
+            <li><a href="../products/wind-turbines.html">Wind Turbines</a></li>
+          </ul>
+        </nav>
+        <nav class="site-footer__col" aria-label="Planning guides and tools">
+          <h3>Sizing &amp; Guides</h3>
+          <ul>
+            <li><a href="../resources/sizing-calculator.html">System Sizing Calculator</a></li>
+            <li><a href="../resources/index.html">All Buyer Guides</a></li>
+            <li><a href="../resources/air-cooled-vs-liquid-cooled-bess.html">Air vs Liquid-Cooled 215 kWh BESS</a></li>
+            <li><a href="../resources/lv-vs-hv-lithium-battery-modules.html">48V LV vs High-Voltage Batteries</a></li>
+            <li><a href="../resources/microinverters-vs-string-inverters.html">Microinverters vs String Inverters</a></li>
+            <li><a href="../resources/complete-solar-storage-system.html">Complete Solar + Storage Sizing</a></li>
+          </ul>
+        </nav>
+        <nav class="site-footer__col" aria-label="Procurement and legal">
+          <h3>Reference &amp; Policy</h3>
+          <ul>
+            <li><a href="../resources/storage-planning.html">Storage Planning Guide</a></li>
+            <li><a href="../resources/hybrid-power.html">Hybrid &amp; Off-Grid Guide</a></li>
+            <li><a href="../resources/project-checklist.html">Export Project Checklist</a></li>
+            <li><a href="../resources/catalog-reference.html">Technical Source Register</a></li>
+            <li><a href="../resources/privacy.html">Analytics &amp; Privacy Notice</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <p>Shandong Lantian Energy Technology Co., Ltd. · Direct WhatsApp +86 152 2422 0207</p>
+        <p>Published specifications are reviewed supplier-reference data. Final configuration, certifications, availability and commercial terms are confirmed at quotation.</p>
+      </div>
+    </div>
+  </footer>
+  <a class="whatsapp-float whatsapp-float--labelled" href="https://wa.me/8615224220207?text=Hello%20Shandong%20Lantian%2C%20I%20would%20like%20to%20discuss%20a%20product%20or%20energy%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-wa-slot="floating"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.5 9.5 0 0 0-8.2 14.3L2.5 21l4.8-1.3A9.5 9.5 0 1 0 12 2Zm0 17.2a7.7 7.7 0 0 1-3.9-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 1 1 12 19.2Zm4.2-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-1.4-.7-2.4-1.6-3.1-2.9-.2-.3.2-.4.5-1 .1-.2 0-.4 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.5 3.9 1.7.7 2.7.8 3.6.7.6-.1 1.4-.6 1.6-1.1.2-.5.2-1 .2-1.1-.1-.2-.3-.2-.5-.3Z"/></svg><span class="whatsapp-float__label">Chat on WhatsApp</span></a>
+  <!-- site-footer:end -->
+</body>
+</html>

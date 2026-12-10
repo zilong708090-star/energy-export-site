@@ -1,6 +1,18 @@
-# Shandong Lantian Energy Technology Co., Ltd. — SEO maintenance, 2026-12-03
+# Shandong Lantian Energy Technology Co., Ltd. — Organic SEO, Architecture & WhatsApp Conversion Upgrade, 2026-12-05
 
 Public website: https://www.photovoltaicpanels.com.cn/
+
+## Current build, architecture and verification (2026-12-05)
+
+This release keeps all 65 existing canonical URLs, the custom domain (`www.photovoltaicpanels.com.cn`), HTTPS canonicals, the 50 reviewed product records and their 46 white-background product photographs, and the strict physical boundaries between commercial storage cabinets, standalone DC battery modules and containerized DC battery storage. No prices, reviews, certifications, project claims or company milestones were invented.
+
+Key upgrades in this release:
+- **P0 analytics & hygiene fixes**: Aligned `resources/privacy.html` meta description and `app.js` header comment with the live enabled-without-banner GA4 setup (`G-P2KJHXDBS2`, ads and Google signals denied, DNT/GPC respected, browser opt-out on privacy page); refined `whatsapp_click` attribution (`button_location`, `page_type`, `product_id`, zero PII); updated `scripts/check-analytics.mjs` to validate the live behaviour plus paused/opt-in fallback modes.
+- **P1 sitewide navigation, redesigned homepage & WhatsApp funnel**: Added unified crawlable primary navigation (`Storage`, `Inverters`, `Solar PV`, `Wind`, `Sizing Tool`, `Guides`, `WhatsApp Quote` + responsive mobile drawer) and a practical four-column footer across all pages via `scripts/site-chrome.mjs` and `scripts/sync-resource-chrome.mjs`, eliminating orphan pages (`69/69` canonical pages reachable from the homepage). Rebuilt `index.html` with a single `<h1>`, product-first layout, 6 featured commercial models, zero duplicated homepage imagery (15 distinct images vs 38 previously), lazy-loaded non-hero/dialog images, contextual WhatsApp CTAs, one-click WhatsApp number copy, and a local vector QR code (`assets/whatsapp-qr.svg`) modal for desktop buyers. Upgraded the 3-product comparison dialog (`catalog.js`) with a direct "Quote these models on WhatsApp" CTA.
+- **P2 organic growth tools, comparison guides & product-page depth**: Added `resources/index.html` (Buyer Guides Hub), `resources/sizing-calculator.html` + `sizing-calculator.js` (client-side commercial solar & BESS preliminary sizing estimator mapped to real catalogue models and WhatsApp brief generation), `resources/air-cooled-vs-liquid-cooled-bess.html`, and `resources/lv-vs-hv-lithium-battery-modules.html`. Shortened over-long titles and added direct product links on the 3 older guides. Upgraded all 50 product detail pages (`scripts/build-catalog.mjs`) with commercial search titles on directories, automatic nearby-model comparison tables, spec-table inline WhatsApp CTAs, and 3 factual model-specific buyer FAQs. Shared asset cache tags are `40.1`.
+- **Full build & verification**: Run `PYTHON="<path-to-python-with-pillow>" node scripts/build-site.mjs` (runs `build-catalog.mjs`, `sync-resource-chrome.mjs`, `seo-assets.py`, `build-sitemap.mjs`, `check-catalog.mjs`, `check-seo.mjs`, `check-analytics.mjs`). Also run `node scripts/check-sitemap.mjs` and `node scripts/build-sitemap.mjs --check`. Total HTML files: 72 (69 canonical content pages + 3 compatibility redirects), 50 products, 50 specification downloads.
+
+## Previous SEO maintenance, 2026-12-03
 
 ## Current SEO build and verification
 

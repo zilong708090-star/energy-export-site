@@ -191,6 +191,8 @@ def process_page(page: Path) -> None:
         stats["images"] += 1
 
         # A srcset would fight the JavaScript swaps and the enlarge dialog.
+        if in_dialog:
+            set_attr(items, "loading", "lazy")
         if in_dialog or js_swapped or width_px and width_px <= 160:
             del_attr(items, "srcset")
             del_attr(items, "sizes")
@@ -201,11 +203,13 @@ def process_page(page: Path) -> None:
             variant = webp_for(source, width)
             candidates.append(f"{relative_url(variant, page_dir)} {width}w")
         set_attr(items, "srcset", ", ".join(candidates))
-        set_attr(
-            items,
-            "sizes",
-            f"{width_px}px" if width_px and width_px <= 400 else "(max-width: 700px) 92vw, 45vw",
-        )
+        existing_sizes = get_attr(items, "sizes")
+        if not existing_sizes:
+            set_attr(
+                items,
+                "sizes",
+                f"{width_px}px" if width_px and width_px <= 400 else "(max-width: 700px) 92vw, 45vw",
+            )
         stats["srcset"] += 1
         return render_tag("img", items)
 

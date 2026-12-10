@@ -44,9 +44,11 @@ while(queue.length) {
     if(urls.has(target.href)&&!reached.has(target.href)) queue.push(target.href);
   }
 }
-for(const [url,{file,html}] of urls) {
-  if(file.includes(path.sep+'products'+path.sep)||nodes(html).some(node=>node['@type']==='Article'))
-    assert.ok(reached.has(url),'Product or article needs a static link path from the homepage: '+url);
+for(const [url,{file}] of urls) {
+  assert.ok(reached.has(url),'Every canonical page needs a static crawlable link path from the homepage (zero orphan pages): '+url+' ('+file+')');
+}
+for(const {file,html} of pages) {
+  assert.equal((html.match(/<h1\b/gi)||[]).length,1,'Every canonical page has exactly one H1: '+file);
 }
 const article=urls.get(origin+'resources/microinverters-vs-string-inverters.html');
 assert.ok(article,'Latest inverter guide is included');

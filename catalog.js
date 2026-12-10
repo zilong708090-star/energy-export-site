@@ -132,6 +132,28 @@
         tbody.append(row);
       }
       table.append(tbody); target.append(table);
+
+      const waBox = document.querySelector('[data-compare-wa-box]');
+      if (waBox) {
+        const summaryList = products.map(p => `${p.name} (${p.source?.model || p.id})`).join('; ');
+        const msg = `Hello Shandong Lantian, I am comparing ${products.length} configurations: ${summaryList}. Please advise availability, datasheets and quotation.`;
+        waBox.replaceChildren();
+        const note = textCell('p', `Ready to quote these ${products.length} compared models? Send your selection directly on WhatsApp.`);
+        const actions = document.createElement('div');
+        actions.className = 'compare-dialog__cta-actions';
+        const waLink = textCell('a', `Quote these ${products.length} models on WhatsApp ↗`);
+        waLink.className = 'button button--small button--bright';
+        waLink.href = `https://wa.me/8615224220207?text=${encodeURIComponent(msg)}`;
+        waLink.target = '_blank';
+        waLink.rel = 'noopener';
+        waLink.setAttribute('data-wa-slot', 'compare_modal');
+        const qrBtn = textCell('button', 'Scan QR');
+        qrBtn.type = 'button';
+        qrBtn.className = 'button button--small button--ghost-light';
+        qrBtn.setAttribute('data-wa-qr-open', '');
+        actions.append(waLink, qrBtn);
+        waBox.append(note, actions);
+      }
     };
     const closeComparison = () => { compareDialog?.close(); document.body.classList.remove('catalog-dialog-open'); };
     compareOpen?.addEventListener('click',() => {

@@ -253,12 +253,37 @@
     render();
   };
 
+  const pageType = () => {
+    const path = pagePath();
+    if (path === "/" || path === "/index.html") return "home";
+    if (path.includes("/products/details/")) return "product";
+    if (path.includes("/products/")) return "category";
+    if (path.includes("/resources/sizing-calculator.html")) return "tool";
+    if (path.includes("/resources/")) return "guide";
+    return "other";
+  };
   const buttonLocation = link => {
+    const explicit = link.getAttribute("data-wa-slot");
+    if (explicit) return explicit;
     if (link.closest(".whatsapp-float")) return "floating";
     if (link.closest(".site-header, header")) return "header";
+    if (link.closest(".catalog-dialog, #catalog-compare-dialog")) return "compare_modal";
+    if (link.closest(".sizing-tool, #sizing-calculator")) return "calculator";
     if (link.closest(".contact-section, #brief, .whatsapp-contact")) return "contact";
+    if (link.closest(".catalog-specifications, #specifications")) return "spec_table";
     if (link.closest(".catalog-product, .catalog-quotation, .detail-hero, [data-product-id]")) return "product";
+    if (link.closest(".resource-article, .resource-cta, .resource-hero")) return "guide";
+    if (link.closest(".hero, .home-hero")) return "hero";
+    if (link.closest(".footer, footer")) return "footer";
     return "other";
+  };
+  const productContext = link => {
+    const explicit = link.getAttribute("data-product-id");
+    if (explicit) return explicit;
+    const card = link.closest("[data-product-id]");
+    if (card?.getAttribute("data-product-id")) return card.getAttribute("data-product-id");
+    const match = pagePath().match(/\/products\/details\/([a-z0-9-]+)\.html$/i);
+    return match ? match[1] : "";
   };
   document.addEventListener("click", event => {
     if (!active || !allowed() || !tagLoaded) {
@@ -272,9 +297,15 @@
     try { url = new URL(link.getAttribute("href"), window.location.href); } catch { return; }
     if (url.protocol !== "https:" || !["wa.me", "api.whatsapp.com", "web.whatsapp.com"].includes(url.hostname.toLowerCase())) return;
     // Deliberately omit the phone, message, full URL and any user-entered content.
-    gtag("event", "whatsapp_click", {
-      contact_method: "whatsapp", button_location: buttonLocation(link), page_path: pagePath()
-    });
+    const payload = {
+      contact_method: "whatsapp",
+      button_location: buttonLocation(link),
+      page_type: pageType(),
+      page_path: pagePath()
+    };
+    const pid = productContext(link);
+    if (pid) payload.product_id = pid;
+    gtag("event", "whatsapp_click", payload);
   }, { passive: true });
 
   window.addEventListener("storage", event => {
