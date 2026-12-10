@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "sitemapHash": "df3f168bb03b43588f2c3b2a16afc168c6d289f5973f3bbc65e6623d6dec9f29",
-  "sitemapLastmod": "2026-12-05",
+  "sitemapHash": "9adce324ac5f88d6503ca2b75e15d99c018fabf5fd1c3906a8f57a17b1da2146",
+  "sitemapLastmod": "2026-12-10",
   "pages": {
     "https://www.photovoltaicpanels.com.cn/": {
       "file": "index.html",
@@ -293,6 +293,11 @@
       "hash": "7f32371c731cb2fe0fe1434fbfe02205add448883b3bbb3705469a94f6f883ed",
       "lastmod": "2026-12-05"
     },
+    "https://www.photovoltaicpanels.com.cn/resources/440w-vs-450w-full-black-solar-panels.html": {
+      "file": "resources/440w-vs-450w-full-black-solar-panels.html",
+      "hash": "006dbd03db4e5010d2a40252c8f1a1b4ceded69c26565efa7cd304247a6d9993",
+      "lastmod": "2026-12-10"
+    },
     "https://www.photovoltaicpanels.com.cn/resources/air-cooled-vs-liquid-cooled-bess.html": {
       "file": "resources/air-cooled-vs-liquid-cooled-bess.html",
       "hash": "c83860ee1ab8ea67557e820f9bffc44e589edafedfdcfa4a22337b5490666e49",
@@ -315,8 +320,8 @@
     },
     "https://www.photovoltaicpanels.com.cn/resources/index.html": {
       "file": "resources/index.html",
-      "hash": "df9531f340271d022d2e4a0f14bc92770acd2fb571544661dfd39321a10298bc",
-      "lastmod": "2026-12-05"
+      "hash": "a9660a30b88a29979b9bbaf0fac133b5d64456d49b547f6bc5b300d82005e98b",
+      "lastmod": "2026-12-10"
     },
     "https://www.photovoltaicpanels.com.cn/resources/lv-vs-hv-lithium-battery-modules.html": {
       "file": "resources/lv-vs-hv-lithium-battery-modules.html",
