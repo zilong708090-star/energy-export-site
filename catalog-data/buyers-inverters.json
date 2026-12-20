@@ -1,0 +1,128 @@
+{
+  "inverter-off-grid-5kw": {
+    "title": "5 kW Off-Grid Solar Inverter for 230 V Loads",
+    "description": "Plan a 230 V off-grid system with a 5 kW inverter, two MPPTs and up to 8 kW of PV input. Check motor starting demand and battery limits before ordering.",
+    "question": "Can the 5 kW inverter start a pump while other loads are running?",
+    "answer": "The listed peak is 10 kW for 10 seconds. Add the pump’s starting demand to the loads already running, then check the starting current and duration with the supplier. Once the pump is running, the combined load must fit the 5 kW continuous rating. The battery must also support the surge.",
+    "compare": "inverter-off-grid-8-8kw",
+    "anchor": "8.8 kW off-grid inverter",
+    "selection": "List the largest motor start and the loads already running when it starts. Compare both with the permitted peak duration."
+  },
+  "inverter-off-grid-8-8kw": {
+    "title": "8.8 kW Off-Grid Solar Inverter for 230 V",
+    "description": "Review the 8.8 kW single-phase off-grid inverter for larger loads. Check the 14.08 kW PV input limit and how battery voltage affects available power.",
+    "question": "Can a 40 V battery deliver the full 8.8 kW on its own?",
+    "answer": "At 40 V, the inverter’s 190 A discharge limit allows up to 7.6 kW of DC input before conversion losses. Battery voltage can fall under load, so use the lowest expected operating voltage and the battery’s continuous current limit when estimating how much AC load the battery alone can support.",
+    "compare": "inverter-off-grid-5kw",
+    "anchor": "5 kW off-grid inverter",
+    "selection": "Check the battery current at the lowest planned operating voltage for an evening when the array contributes no power."
+  },
+  "inverter-single-hybrid-3-6kw": {
+    "title": "3.6 kW Single-Phase Hybrid Solar Inverter",
+    "description": "Compare a 3.6 kW hybrid inverter for 220 or 230 V homes with the 6 kW model. Review dual MPPT inputs, the 40–60 V battery range and rooftop array limits.",
+    "question": "Is a 5 kW rooftop array too large for the 3.6 kW hybrid inverter?",
+    "answer": "A 5 kW array falls below the listed 5.76 kW PV input limit. The AC rating stays at 3.6 kW, so check how often the home can use solar power and when the battery can take a charge. If daytime AC demand often exceeds 3.6 kW, review the larger model.",
+    "compare": "inverter-single-hybrid-6kw",
+    "anchor": "6 kW single-phase hybrid inverter",
+    "selection": "Group essential household circuits by simultaneous demand and check the separate backup output rating before selecting loads."
+  },
+  "inverter-single-hybrid-6kw": {
+    "title": "6 kW Single-Phase Hybrid Solar Inverter",
+    "description": "Size a 6 kW hybrid solar inverter for a 220 or 230 V home. Compare its 9.6 kW PV input and 135 A battery limit with the smaller 3.6 kW option.",
+    "question": "Will one 51.2 V, 100 A battery run a 6 kW load after sunset?",
+    "answer": "At its nominal voltage, a battery limited to 100 A supplies at most 5.12 kW of DC power before conversion losses. The inverter’s 135 A limit cannot increase the battery’s output. For a 6 kW evening load, ask for a compatible battery bank with sufficient continuous discharge current across its operating voltage range.",
+    "compare": "inverter-single-hybrid-3-6kw",
+    "anchor": "3.6 kW single-phase hybrid inverter",
+    "selection": "For overnight use, ask the battery supplier for sustained discharge current at low charge and at your expected room temperature."
+  },
+  "inverter-three-hybrid-8kw": {
+    "title": "8 kW Three-Phase Hybrid Solar Inverter",
+    "description": "Compare the 8 kW and 12 kW three-phase hybrid inverters for rooftop solar. Check the 40–60 V battery range, PV string layout and load on each phase.",
+    "question": "Does moving from 8 kW to 12 kW give me more independent PV inputs?",
+    "answer": "Both models have two independent MPPTs with two string connections per tracker. The 12 kW model raises the PV input limit from 12.8 kW to 19.2 kW. If your roof has three sections that need separate tracking, increasing the inverter rating alone will leave you with the same two trackers.",
+    "compare": "inverter-three-hybrid-12kw",
+    "anchor": "12 kW three-phase hybrid inverter",
+    "selection": "Map the loads on each phase. Ask how much imbalance the backup output supports when a large single-phase load starts."
+  },
+  "inverter-three-hybrid-12kw": {
+    "title": "12 kW Three-Phase Hybrid Solar Inverter",
+    "description": "Review a 12 kW hybrid inverter for 380 or 400 V three-phase sites with a 40–60 V battery. Check the 19.2 kW PV limit and battery discharge requirements.",
+    "question": "How much battery current would a 12 kW load draw at 48 V?",
+    "answer": "A 12 kW load would require 250 A at 48 V even before conversion losses. That exceeds the inverter’s 240 A battery limit. For a site that needs full output after dark, ask for a battery-only power curve across the intended voltage range and check the load on each phase.",
+    "compare": "inverter-three-hybrid-8kw",
+    "anchor": "8 kW three-phase hybrid inverter",
+    "selection": "Compare the evening load with the battery power available across its voltage range, including at the low-charge cut-off."
+  },
+  "inverter-commercial-hybrid-30kw": {
+    "title": "30 kW High-Voltage Hybrid Solar Inverter",
+    "description": "Assess a 30 kW commercial hybrid inverter with two 160–800 V battery inputs and three MPPTs. Compare PV string layouts for a three-phase rooftop project.",
+    "question": "How many roof sections can the 30 kW model track separately?",
+    "answer": "The six string connections share three independent MPPTs. For a roof with east, west and south arrays, each orientation could have its own tracker if the string voltages and currents fit. A fourth section with a different tilt or shading pattern may benefit from the fourth tracker on the 50 kW model.",
+    "compare": "inverter-commercial-hybrid-50kw",
+    "anchor": "50 kW high-voltage hybrid inverter",
+    "selection": "Draw the roof in three tracker groups and mark the string count, orientation and module current for each group."
+  },
+  "inverter-commercial-hybrid-50kw": {
+    "title": "50 kW High-Voltage Hybrid Solar Inverter",
+    "description": "Plan commercial solar and storage with a 50 kW three-phase hybrid inverter. Review four MPPTs, up to 80 kW of PV input and two 160–800 V battery inputs.",
+    "question": "Can two 400 V battery banks supply the full 50 kW overnight?",
+    "answer": "At 400 V per input, the two 50 A channels together allow up to 40 kW of DC power before conversion losses. Ask for the minimum battery voltage needed to sustain your overnight load. The 30 kW and 50 kW versions share these current limits, even though their AC ratings differ.",
+    "compare": "inverter-commercial-hybrid-30kw",
+    "anchor": "30 kW high-voltage hybrid inverter",
+    "selection": "List each battery input separately in the project brief, with its voltage range, current limit and BMS protocol."
+  },
+  "inverter-grid-string-20kw": {
+    "title": "20 kW Three-Phase Grid-Tied Solar Inverter",
+    "description": "Check a 20 kW string inverter for a commercial rooftop with two array orientations. Review four string connections, the 26 kW PV limit and AC output.",
+    "question": "Can I use the 20 kW string inverter on an east-west roof?",
+    "answer": "The two MPPTs let you assign the east and west arrays to separate trackers. Each tracker has two string connections. Group strings with similar electrical characteristics on the same tracker. If a third roof area needs independent tracking, the 40 kW model offers three MPPTs.",
+    "compare": "inverter-grid-string-40kw",
+    "anchor": "40 kW commercial string inverter",
+    "selection": "For an east-west roof, list the string length and expected current on each slope before assigning the two trackers."
+  },
+  "inverter-grid-string-40kw": {
+    "title": "40 kW Commercial Solar String Inverter",
+    "description": "Compare 40 kW and 50 kW grid-tied string inverters for commercial roofs. The 40 kW unit has three MPPTs, nine string connections and a 52 kW PV input limit.",
+    "question": "Would a 50 kW rooftop array need the 50 kW string inverter?",
+    "answer": "A 50 kW DC array fits within the 40 kW inverter’s 52 kW PV input limit by power alone. Model the energy lost when AC output reaches 40 kW. Compare that loss with the cost of the 50 kW unit and check whether the site can use or export the extra output.",
+    "compare": "inverter-grid-string-50kw",
+    "anchor": "50 kW commercial string inverter",
+    "selection": "For a warehouse roof, compare midday clipping at 40 kW with the site export limit and daytime consumption."
+  },
+  "inverter-grid-string-50kw": {
+    "title": "50 kW Commercial Solar String Inverter",
+    "description": "Compare a 50 kW three-phase string inverter with the 50 kW hybrid option. Check four MPPTs, a 65 kW PV input limit and the equipment needed for storage.",
+    "question": "Which 50 kW inverter should I quote if the site may add batteries?",
+    "answer": "The grid-tied string model serves daytime PV generation and has no listed battery input. Adding storage would require separate battery conversion equipment. The 50 kW hybrid model has two 160–800 V battery inputs. Ask for both system layouts if storage is part of a later project phase.",
+    "compare": "inverter-commercial-hybrid-50kw",
+    "anchor": "50 kW high-voltage hybrid inverter",
+    "selection": "If the site plans battery storage later, request a diagram showing where the separate battery converter would connect."
+  },
+  "inverter-grid-string-100kw": {
+    "title": "100 kW Industrial Solar String Inverter",
+    "description": "Evaluate a 100 kW grid-tied inverter for factory roofs or ground mounts. Check six MPPTs, 40 A per tracker and up to 150 kW of PV input.",
+    "question": "Can I connect four 13 A strings to each of the six MPPTs?",
+    "answer": "Four strings delivering 13 A each would total 52 A on one tracker, above the 40 A limit. The four connections per tracker give you layout options. Check the combined operating current and the separate short-circuit limit for each group before deciding how many strings to include.",
+    "compare": "inverter-grid-string-50kw",
+    "anchor": "50 kW commercial string inverter",
+    "selection": "Check operating current and short-circuit current for every tracker group, particularly when using high-current bifacial modules."
+  },
+  "inverter-micro-800w": {
+    "title": "800 W Dual-MPPT Solar Microinverter",
+    "description": "Check an 800 W grid-tied microinverter for two solar panels. Review the 210–560 W recommended range per panel, 13 A input limit and 60 V maximum voltage.",
+    "question": "Can I pair two 500 W solar panels with this 800 W microinverter?",
+    "answer": "It depends on panel current. The catalogue’s 500 W commercial module delivers 15.03 A at maximum power under standard test conditions. That exceeds the 13 A limit on each input of this version. For higher-current modules, check the 18 A alternative and confirm voltage and short-circuit limits separately.",
+    "compare": "inverter-micro-2000w",
+    "anchor": "2 kW four-input microinverter",
+    "selection": "Send the panel label with your enquiry so each input can be checked against module current and cold-weather voltage."
+  },
+  "inverter-micro-2000w": {
+    "title": "2 kW Solar Microinverter for Four Panels",
+    "description": "Review a 2 kW grid-tied microinverter with four independent MPPTs. Check 210–700 W panels against the 18 A input limit and compare the two-panel option.",
+    "question": "How much AC power can I get from four 580 W panels?",
+    "answer": "Four 580 W panels total 2.32 kW of rated DC capacity. This microinverter is rated for 2 kW AC across all four inputs, so output can level off in strong sunlight. For bifacial panels, include rear-side generation when checking the 18 A current limit on each input.",
+    "compare": "inverter-micro-800w",
+    "anchor": "800 W two-input microinverter",
+    "selection": "For four panels with different orientations, identify each module and its shading pattern on the proposed input layout."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "wind-400w-carbon-horizontal": {
+    "title": "400 W Carbon-Blade Wind Turbine for 12 V or 24 V",
+    "description": "Compare 12 V and 24 V options for a 400 W wind turbine with a 1.3 m rotor. Check the three- and five-blade choices and controller braking requirements.",
+    "question": "Does the 500 W figure mean I can size a load for 500 W?",
+    "answer": "The carbon-blade model is rated at 400 W at 12 m/s. Its 500 W figure is the maximum output. For a 24 V lighting project, compare both turbines at the wind speeds your site records overnight and check the controller’s charging curve before estimating battery capacity.",
+    "compare": "wind-500w-horizontal",
+    "anchor": "500 W, 24 V turbine",
+    "selection": "Specify the blade count and battery voltage so the supplier can identify the matching rotor and controller."
+  },
+  "wind-500w-horizontal": {
+    "title": "500 W 24 V Horizontal-Axis Wind Turbine",
+    "description": "Review a 500 W horizontal wind turbine with a 1.7 m rotor, nylon composite blades and 24 V rating. Compare rotor clearance with the smaller 400 W model.",
+    "question": "How much more clearance does the 500 W rotor need?",
+    "answer": "The blade tips reach 0.85 m from the shaft, compared with 0.65 m on the 400 W model. Allow for that extra 20 cm of radius when checking the layout. Ask for the full tower and yaw clearance drawing because the tail also moves as wind direction changes.",
+    "compare": "wind-400w-carbon-horizontal",
+    "anchor": "400 W carbon-blade turbine",
+    "selection": "For a 24 V battery site, request the charging curve and compare it with the hours of wind available at tower height."
+  },
+  "wind-1500w-horizontal": {
+    "title": "1.5 kW Farm Wind Turbine with 24 V or 48 V Options",
+    "description": "Check the 2.3 m rotor, 32 kg turbine weight and 24 V or 48 V options for a 1.5 kW farm wind generator. Review the proposed guyed tower and brake.",
+    "question": "What should a farm buyer send with a 24 V or 48 V enquiry?",
+    "answer": "Include the battery bank voltage, controller model and distance from the proposed tower to the battery room. The 1.5 kW turbine is available in two voltage versions. A sketch showing the proposed 6 m guyed tower, cable route and anchor space helps the supplier check the equipment scope.",
+    "compare": "wind-2kw-horizontal",
+    "anchor": "2 kW guyed-tower model",
+    "selection": "Include the proposed guy-wire anchor positions and cable run when comparing the 24 V and 48 V versions."
+  },
+  "wind-2kw-horizontal": {
+    "title": "2 kW Horizontal Wind Turbine Rated at 8 m/s",
+    "description": "Compare the 2 kW turbine’s 3.8 m rotor and 8 m/s rated wind speed with the 3 kW alternative. Review voltage options, generator type and tower loads.",
+    "question": "Which rating matters if my site often sees 8 m/s winds?",
+    "answer": "The 2 kW turbine reaches its published rating at 8 m/s. The 3 kW design has a 9 m/s rating point. To compare energy at your site, request each power curve at 8 m/s and at the lower speeds that account for the most hours of the year.",
+    "compare": "wind-3kw-horizontal",
+    "anchor": "3 kW direct-drive turbine",
+    "selection": "Ask for the power curve below 8 m/s to estimate output during the lower wind speeds recorded at your site."
+  },
+  "wind-3kw-horizontal": {
+    "title": "3 kW Direct-Drive Wind Turbine for Farms and Telecom",
+    "description": "Review a 3 kW horizontal wind turbine with a 4.6 m rotor and 8 m or 12 m tower options. Check rated wind speed, DC voltage choices and site access.",
+    "question": "Should I request the 8 m or the 12 m tower?",
+    "answer": "Mark the height and distance of nearby trees, buildings and other obstructions on a site plan. Compare wind measurements at the proposed hub heights and get a separate foundation and access estimate for each tower. Both versions use a 4.6 m rotor, so blade clearance matters at either height.",
+    "compare": "wind-2kw-horizontal",
+    "anchor": "2 kW turbine with a 3.8 m rotor",
+    "selection": "Compare the wind profile and access cost for both tower heights before choosing the farm layout."
+  },
+  "wind-20kw-horizontal": {
+    "title": "20 kW Commercial Wind Turbine with a 10 m Rotor",
+    "description": "Check a 20 kW horizontal wind turbine rated at 11 m/s for commercial projects. Review the 680 kg turbine head, voltage options and lifting requirements.",
+    "question": "Is 680 kg the full shipment weight for a 20 kW turbine?",
+    "answer": "The 680 kg value covers the turbine head. For a freight estimate, request separate packed weights and dimensions for the head, blade set, tower sections, controller and accessories. A 10 m rotor diameter alone cannot tell the receiving team the longest crate or the heaviest lift.",
+    "compare": "wind-10kw-pitch-controlled",
+    "anchor": "10 kW variable-pitch model",
+    "selection": "Request the turbine-head lifting drawing and blade packing lengths before agreeing crane access and delivery terms."
+  },
+  "wind-5kw-pitch-controlled": {
+    "title": "5 kW Pitch-Controlled Wind Turbine for 120 or 240 V DC",
+    "description": "Check a 5 kW variable-pitch wind turbine with a 5.6 m rotor and 120 V or 240 V DC options. Review braking, tower scope and the 11 m/s rated wind speed.",
+    "question": "Could I use the same controller if I later move from 5 to 10 kW?",
+    "answer": "Both models list a 240 V DC option, but their maximum outputs differ at 6.5 kW and 12 kW. Send the controller datasheet and braking arrangement with the enquiry. Ask the supplier to confirm the supported turbine, input range and diversion load for each configuration.",
+    "compare": "wind-10kw-pitch-controlled",
+    "anchor": "10 kW pitch-controlled turbine",
+    "selection": "Confirm which braking components and controller are included with the 120 V or 240 V version in your quotation."
+  },
+  "wind-10kw-pitch-controlled": {
+    "title": "10 kW Wind Turbine for Wind-Solar Hybrid Systems",
+    "description": "Compare 240 V and 500 V DC options for a 10 kW pitch-controlled wind turbine. Check the 7.78 m rotor, braking options and hybrid system interfaces.",
+    "question": "Can the turbine feed an existing solar inverter’s PV input?",
+    "answer": "A 240 V or 500 V DC option alone does not establish compatibility with a PV input. Request a diagram showing the wind controller, braking path and connection to the hybrid system. Check how the controller handles the turbine’s 12 kW maximum output when the battery is full.",
+    "compare": "wind-5kw-pitch-controlled",
+    "anchor": "5 kW hybrid wind option",
+    "selection": "Show how wind and PV share the battery and how turbine output is managed when charging stops."
+  },
+  "wind-30kw-pitch-controlled": {
+    "title": "30 kW Variable-Pitch Wind Turbine with 13.1 m Rotor",
+    "description": "Plan a 30 kW wind turbine installation using the 13.1 m rotor, listed 20 m minimum tower height, 240 V or 500 V DC options and automatic braking details.",
+    "question": "How do the 3, 3.5 and 12 m/s figures affect production estimates?",
+    "answer": "The rotor starts turning at 3 m/s. The listed cut-in speed is 3.5 m/s, and the turbine reaches its 30 kW rating at 12 m/s. For an annual estimate, combine the supplier’s power curve with wind-speed hours at the planned hub height, including hours below cut-in.",
+    "compare": "wind-10kw-pitch-controlled",
+    "anchor": "10 kW model rated at 11 m/s",
+    "selection": "Check tower transport, assembly space and lifting access for the 13.1 m rotor before requesting a freight estimate."
+  },
+  "wind-1kw-vertical": {
+    "title": "1 kW Vertical-Axis Wind Turbine for 48 V or 110 V",
+    "description": "Review the 1 kW straight-blade wind turbine with a 2 m diameter and 2.8 m rotor height. Check the 48 V and 110 V options and the 10 m/s rating point.",
+    "question": "Will the 1 kW vertical rotor fit a narrower space than the 2.5 kW model?",
+    "answer": "The 1 kW rotor is shorter at 2.8 m, but its diameter is 2 m. The 2.5 kW H-type rotor is 3.6 m tall and only 1.8 m across. Check both dimensions against the site drawing, then add the manufacturer’s service and structural clearances.",
+    "compare": "wind-2500w-vertical",
+    "anchor": "2.5 kW H-type turbine",
+    "selection": "Mark the full 2.8 m rotor height on the site elevation and request the support loads for structural review."
+  },
+  "wind-2500w-vertical": {
+    "title": "2.5 kW H-Type Vertical Wind Turbine for 48 V or 96 V",
+    "description": "Check the 2.5 kW H-type wind turbine’s five aluminium blades, 1.8 m rotor diameter and 48 V or 96 V rating. Compare its wind requirements with the 1 kW model.",
+    "question": "How should I compare two vertical turbines for a 48 V system?",
+    "answer": "The 2.5 kW H-type and 1 kW straight-blade turbines both list 48 V. They reach rated power at 12 m/s and 10 m/s respectively. For a battery project, ask for charging output at your typical wind speeds and confirm that the controller supports the selected generator and battery.",
+    "compare": "wind-1kw-vertical",
+    "anchor": "1 kW straight-blade model",
+    "selection": "Send the available width and height separately. The tall H-type rotor needs clearance along its full vertical span."
+  },
+  "wind-5kw-vertical": {
+    "title": "5 kW Vertical-Axis Wind Turbine with 4.8 m Rotor Height",
+    "description": "Compare a 5 kW vertical wind turbine with its pitch-controlled alternative. Check the 4.5 m rotor diameter, 500 kg turbine weight and listed 220 V output.",
+    "question": "How does the vertical 5 kW option change the site layout?",
+    "answer": "The vertical rotor measures 4.5 m across and 4.8 m high. The pitch-controlled 5 kW turbine has a 5.6 m rotor diameter. Both reach rated power at 11 m/s. Request separate support drawings and load data so the local engineer can compare foundations and maintenance access.",
+    "compare": "wind-5kw-pitch-controlled",
+    "anchor": "5 kW pitch-controlled alternative",
+    "selection": "Request foundation loads and lifting details for the 500 kg turbine before comparing it with a horizontal rotor."
+  }
+}

@@ -30,9 +30,9 @@ const categories = [
     id: 'inverters',
     file: 'inverters.html',
     label: 'Inverters',
-    seoTitle: 'Hybrid, Off-Grid, Grid-Tied & Micro Inverters (800W–100kW)',
+    seoTitle: '800 W–100 kW Hybrid, Off-Grid & Grid-Tied Solar Inverters',
     title: 'Power conversion.<br><em>The right connection.</em>',
-    description: 'Explore off-grid, hybrid, microinverter and grid-connected power conversion from 800 W to 100 kW. Match the battery interface, phase arrangement and PV inputs to the way your site operates.',
+    description: 'Compare 14 hybrid, off-grid and grid-tied solar inverters, including microinverters. Check phase, battery voltage and MPPT inputs for your PV array.',
     image: 'assets/authorized-backup-power-room.jpg',
     imageAlt: 'Battery and inverter equipment installed in a dedicated power room',
     guide: 'resources/hybrid-power.html',
@@ -43,9 +43,9 @@ const categories = [
     id: 'solar',
     file: 'solar-modules.html',
     label: 'Solar PV modules',
-    seoTitle: 'N-Type Bifacial, Rooftop & Flexible Solar PV Modules',
+    seoTitle: '100–760 W Solar Panels for Rooftops & Ground Mounts',
     title: 'Solar generation.<br><em>Find your module.</em>',
-    description: 'Review 100 W to 760 W solar PV module formats, N-type cell technologies and bifacial electrical characteristics. Compare rated outputs and dimensions for commercial rooftops and ground mounts.',
+    description: 'Compare rooftop, full-black, flexible and bifacial solar panels from 100 W to 760 W. Check panel size, weight and string voltage before requesting a quote.',
     image: 'assets/supplier-solar-production.jpg',
     imageAlt: 'A solar module on a production line',
     guide: 'resources/complete-solar-storage-system.html',
@@ -56,9 +56,9 @@ const categories = [
     id: 'wind',
     file: 'wind-turbines.html',
     label: 'Wind Turbines',
-    seoTitle: 'Horizontal & Vertical Wind Turbines (400W–30kW)',
+    seoTitle: '400 W to 30 kW Horizontal & Vertical Wind Turbines',
     title: 'Wind Turbines.<br><em>Turn wind into power.</em>',
-    description: 'Explore complete 400 W to 30 kW horizontal-axis, pitch-controlled and vertical-axis wind turbine configurations. Compare rated generator power, wind speeds and control architecture.',
+    description: 'Compare small wind turbines for farms, remote power and commercial sites. Review rotor size, rated wind speed, voltage options and pitch control.',
     image: 'assets/supplier-wind-field.webp',
     imageAlt: 'Complete wind turbines installed across farmland',
     guide: 'resources/project-checklist.html',
@@ -95,9 +95,9 @@ const directories = records.flatMap(category => category.id === 'storage' ? [
     scope: 'cabinets',
     file: 'energy-storage.html',
     label: 'Energy Storage Cabinets',
-    seoTitle: '215–261 kWh C&I Battery Energy Storage Cabinets',
+    seoTitle: '215–261 kWh Commercial Battery Storage Cabinets',
     title: 'Energy storage.<br><em>Cabinet systems.</em>',
-    description: 'Commercial and industrial 100–125 kW / 215–261 kWh battery energy storage cabinets. Compare air-cooled and liquid-cooled thermal management, AC grid interfaces and dimensions.',
+    description: 'Compare 100 kW / 215 kWh and 125 kW / 261 kWh commercial BESS cabinets for peak shaving. Check cooling, cabinet footprint and AC grid requirements.',
     guide: 'resources/air-cooled-vs-liquid-cooled-bess.html',
     guideLabel: 'Compare air-cooled vs liquid-cooled 215–261 kWh BESS',
     function: 'Battery capacity. Cabinet integration.',
@@ -107,9 +107,9 @@ const directories = records.flatMap(category => category.id === 'storage' ? [
     scope: 'battery-modules',
     file: 'battery-modules.html',
     label: 'Battery Modules',
-    seoTitle: '48V & High-Voltage LFP Battery Modules (2.5–40 kWh)',
+    seoTitle: '2.56–40.96 kWh LFP Batteries for Solar Storage',
     title: 'Battery modules.<br><em>DC energy storage.</em>',
-    description: 'Wall-mounted, 4U rack-mounted (25.6 V / 51.2 V) and IP65 high-voltage stacked (204.8–409.6 V) LFP battery modules. These battery-only formats store DC energy and require a separately matched inverter or PCS.',
+    description: 'Compare 25.6 V and 51.2 V rack batteries, a 51.2 V wall battery and 204.8–409.6 V stacks. Match the DC voltage and battery controls to your inverter or PCS.',
     guide: 'resources/lv-vs-hv-lithium-battery-modules.html',
     guideLabel: 'Compare 48V low-voltage vs high-voltage stacked batteries',
     function: 'Battery modules, not AC inverters.',
@@ -120,13 +120,15 @@ const directories = records.flatMap(category => category.id === 'storage' ? [
     scope: 'containers',
     file: 'containerized-storage.html',
     label: 'Containerized Battery Storage',
-    seoTitle: '3.73 MWh Containerized Battery Storage Systems',
+    seoTitle: 'Containerized Battery Storage for Utility Projects',
     title: 'Containerized storage.<br><em>Battery infrastructure.</em>',
-    description: '20 ft 3.73 MWh liquid-cooled DC battery-container configurations for utility and large industrial storage projects. External PCS, transformer, protection and site-side equipment are specified separately.',
+    description: 'Plan a 3.73 MWh liquid-cooled DC battery system in a 20 ft container. Check the voltage range, external PCS requirements and delivery access for industrial and utility sites.',
     guide: 'resources/storage-planning.html',
     guideLabel: 'Read the battery storage planning guide',
     function: 'Containerized DC battery capacity.',
-    selectionBasis: 'A battery container is separate from a complete AC power plant. Confirm external conversion, protection, transformer and balance-of-system responsibilities.',
+    questions: ['DC voltage range and PCS input limits', 'AC output target and discharge duration', 'Transformer, switchgear and protection scope', '37 t transport route and lifting access'],
+    advice: 'Ask for the usable AC energy at your project load after the battery reserve, conversion losses and cooling demand. Check the available power at the lowest battery voltage.',
+    selectionBasis: 'The battery operates at 1,164.8–1,500 V DC. Specify the AC power target and discharge time separately so the supplier can check the external PCS and transformer.',
     coverProduct: 'storage-container-3700kwh'
   })
 ] : [{ ...category, scope: category.id }]);
@@ -138,6 +140,22 @@ const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const model = item => clean(item.source?.model || item.id);
 const categoryFor = item => directories.find(category => category.items.some(candidate => candidate.id === item.id));
 const detailFile = item => 'products/details/' + item.id + '.html';
+// Buyer copy stays separate from the supplier data embedded in the interactive catalogue.
+const buyerCopy = new Map();
+for (const category of records) {
+  const copy = JSON.parse(fs.readFileSync(path.join(root, 'catalog-data', 'buyers-' + category.id + '.json'), 'utf8'));
+  for (const item of category.items) {
+    const entry = copy[item.id];
+    if (!entry || !['title', 'description', 'question', 'answer', 'selection'].every(key => entry[key]?.trim())) {
+      throw new Error('Missing buyer guidance for ' + item.id);
+    }
+    const peers = categoryFor(item).items.filter(peer => peer.id !== item.id);
+    if (peers.length ? !entry.anchor?.trim() || !peers.some(peer => peer.id === entry.compare) : entry.compare || entry.anchor) {
+      throw new Error('Invalid comparison in ' + item.id);
+    }
+    buyerCopy.set(item.id, entry);
+  }
+}
 
 for (const item of all) {
   if (!/^[a-z0-9-]+$/.test(item.id)) throw new Error('Invalid product ID');
@@ -200,9 +218,9 @@ function catalogue(category) {
   const base = '../';
   const groups = hub ? directories.map(c => [c.scope, c.label]) : [...new Map(items.map(item => [item.subcategory, item.subcategoryLabel]))];
   const file = hub ? 'products/index.html' : 'products/' + category.file;
-  const title = hub ? 'Energy Storage, Inverters, Solar & Wind Catalogue' : category.seoTitle;
+  const title = hub ? 'Solar, Battery Storage & Wind Equipment Catalogue' : category.seoTitle;
   const description = hub
-    ? 'Compare 50 reviewed commercial energy storage cabinets, LFP battery modules, inverters, N-type solar PV modules and wind turbines. Quote directly on WhatsApp.'
+    ? 'Compare 50 solar panels, inverters, battery systems and wind turbines. Filter by output, check up to three models side by side and request an export quote.'
     : category.description;
   const waMsg = hub
     ? 'Hello Shandong Lantian, I am reviewing your complete energy equipment catalogue and would like a project quotation.'
@@ -212,7 +230,7 @@ function catalogue(category) {
     ? `<section class="catalog-hub"><div class="shell">${crumbs(base)}<p class="eyebrow">THE PRODUCT PORTFOLIO</p><h1>Four technologies.<br><em>50 reviewed configurations.</em></h1><div class="catalog-hub__summary"><p>Compare equipment formats and supplier-reference specifications across commercial storage, inverters, solar PV and wind turbines, or start with our <a class="text-link" href="../resources/sizing-calculator.html">system sizing calculator ↗</a>.</p><div><strong>${all.length}</strong><span>reviewed reference<br>configurations</span></div></div><nav class="catalog-hub__categories" aria-label="Product categories">${directories.map(c => `<a href="${c.file}"><span>${esc(c.label)}</span><strong>${String(c.items.length).padStart(2, '0')}</strong><i aria-hidden="true">↗</i></a>`).join('')}</nav></div></section>`
     : `<section class="catalog-hero"><div class="shell catalog-hero__grid"><div>${crumbs(base, category)}<p class="eyebrow">PRODUCT CATALOGUE / ${esc(category.label)}</p><h1>${category.title}</h1><p class="catalog-hero__description">${esc(category.description)}</p><div class="catalog-hero__actions"><a class="button button--bright" href="#catalogue">Explore ${items.length} configuration${items.length === 1 ? '' : 's'} <span aria-hidden="true">↓</span></a><a class="button button--ghost-light" href="${waUrl(waMsg)}" target="_blank" rel="noopener" data-wa-slot="category_hero">WhatsApp Quote ↗</a></div></div><figure class="catalog-hero__visual catalog-hero__visual--equipment${category.id === 'wind' ? ' catalog-hero__visual--full-turbine' : ''}"><img src="${base + category.image}" alt="${esc(category.imageAlt)}" width="1000" height="800" sizes="(max-width: 760px) 92vw, 42vw"><figcaption><span>${esc(category.label)} / PRODUCT FAMILY</span><strong>${items.length} configuration${items.length === 1 ? '' : 's'}.<br>One clear starting point.</strong></figcaption></figure></div></section>`;
 
-  const guide = hub ? '' : `<section class="catalog-advice"><div class="shell catalog-advice__grid"><div><span class="story-label">BEFORE YOU SELECT</span><h2>The right specification.<br><em>The right system.</em></h2><p>Go beyond one headline number. Confirm the electrical, environmental and installation requirements of the complete project.</p><p><a class="text-link" href="${base + category.guide}">${esc(category.guideLabel || 'Read the planning guide')} <span aria-hidden="true">↗</span></a></p><p><a class="text-link" href="${base}resources/sizing-calculator.html">Estimate capacity with the sizing calculator <span aria-hidden="true">↗</span></a></p>${category.id === 'inverters' ? `<p><a class="text-link" href="${base}resources/microinverters-vs-string-inverters.html">Compare microinverters and string inverters <span aria-hidden="true">↗</span></a></p>` : ''}</div><ol>${category.questions.map((question, index) => `<li><span>0${index + 1}</span><strong>${esc(question)}</strong></li>`).join('')}</ol></div></section>`;
+  const guide = hub ? '' : `<section class="catalog-advice"><div class="shell catalog-advice__grid"><div><span class="story-label">BEFORE YOU SELECT</span><h2>The right specification.<br><em>The right system.</em></h2><p>${esc(category.advice || 'Go beyond one headline number. Confirm the electrical, environmental and installation requirements of the complete project.')}</p><p><a class="text-link" href="${base + category.guide}">${esc(category.guideLabel || 'Read the planning guide')} <span aria-hidden="true">↗</span></a></p><p><a class="text-link" href="${base}resources/sizing-calculator.html">Estimate capacity with the sizing calculator <span aria-hidden="true">↗</span></a></p>${category.id === 'inverters' ? `<p><a class="text-link" href="${base}resources/microinverters-vs-string-inverters.html">Compare microinverters and string inverters <span aria-hidden="true">↗</span></a></p>` : ''}</div><ol>${category.questions.map((question, index) => `<li><span>0${index + 1}</span><strong>${esc(question)}</strong></li>`).join('')}</ol></div></section>`;
 
   const body = hero + storageNavigation(category) + familyNavigation(category, base)
     + `<section class="catalog-directory section" id="catalogue"><div class="shell"><div class="catalog-directory__head"><div><span class="story-label">FIND YOUR CONFIGURATION</span><h2>${hub ? 'The complete catalogue.' : 'Explore the range.'}</h2></div><p>Supplier-reference specifications for product selection.<br>Availability, certificates and warranty confirmed with your quotation.</p></div><div class="catalog-tools"><div class="catalog-filters" role="group" aria-label="Filter products"><button type="button" data-catalog-filter="all" aria-pressed="true">All products <span>${items.length}</span></button>${groups.map(([id, label]) => `<button type="button" data-catalog-filter="${esc(id)}" aria-pressed="false">${esc(label)} <span>${items.filter(item => item[hub ? 'directory' : 'subcategory'] === id).length}</span></button>`).join('')}</div><div class="catalog-search"><label for="catalog-search" class="sr-only">Search products and specifications</label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input type="search" id="catalog-search" placeholder="Search capacity, power or model" autocomplete="off"><button type="button" data-search-clear aria-label="Clear search" hidden>×</button></div></div><div class="catalog-directory__status"><p data-catalog-status role="status" aria-live="polite">Showing ${items.length} of ${items.length} configuration${items.length === 1 ? '' : 's'}</p><span>Select up to 3 products to compare side-by-side and quote on WhatsApp.</span></div><div class="catalog-grid" data-catalog-grid>${items.map(item => card(item, base)).join('')}</div><div class="catalog-empty" data-catalog-empty hidden><h3>No matching configurations.</h3><p>Try a different capacity, power, model or product group.</p><button class="button button--dark" type="button" data-reset-filters>Reset filters</button></div><p class="catalog-reference-note">Product images and technical data are linked to reviewed supplier references. These are selection references, not claims of certified compatibility, current stock or guaranteed performance at every site.</p><p class="sr-only" role="status" aria-live="polite" data-compare-status></p></div></section>`
@@ -240,6 +258,59 @@ function catalogue(category) {
   );
 }
 
+// Rank by the editorial comparison, then family and distance in nominal W or Wh.
+// Each directory has one rating type. Its first headline contains the rated value.
+function headlineRating(item) {
+  const value = item.headlineSpecs[0].value;
+  const match = value.match(/^([\d.]+)\s*([kM]?)W/);
+  if (!match) throw new Error('Unknown rating for ' + item.id);
+  return Number(match[1]) * ({ '': 1, k: 1000, M: 1000000 })[match[2]];
+}
+
+function nearbyProducts(item, category, comparisonId) {
+  const target = headlineRating(item);
+  const distance = peer => Math.abs(headlineRating(peer) - target);
+  return category.items
+    .filter(peer => peer.id !== item.id)
+    .sort((a, b) => Number(b.id === comparisonId) - Number(a.id === comparisonId)
+      || Number(b.subcategory === item.subcategory) - Number(a.subcategory === item.subcategory)
+      || distance(a) - distance(b))
+    .slice(0, 3);
+}
+
+// Only merge labels for equivalent quantities. A slot may contain voltage on
+// one model and a tracker count on another.
+const aliases = new Map([
+  ['Protection', 'Ingress protection'],
+  ['Rated capacity (5HR)', 'Rated capacity'], ['Capacity', 'Rated capacity'],
+  ['Nominal battery energy', 'Battery energy'], ['Nominal energy', 'Battery energy'],
+  ['Rated AC power', 'Rated output'], ['Thermal management', 'Cooling'],
+  ['System voltage', 'Nominal voltage'], ['Maximum charge / discharge current', 'Maximum current'],
+  ['Max. PV input power', 'Max. PV input'], ['Battery voltage range', 'Battery'],
+  ['Max. conversion efficiency', 'Efficiency']
+]);
+const windAliases = new Map([
+  ['Rated wind', 'Rated wind speed'], ['Protection grade', 'Protection'],
+  ['Rated rotation', 'Rotor speed'], ['Rated rotor speed', 'Rotor speed'], ['Rated speed', 'Rotor speed'],
+  ['DC system options', 'DC options'], ['Working DC voltage', 'DC options'],
+  ['Speed regulation', 'Control'], ['Listed voltage options', 'Voltage options'],
+  ['Voltage', 'Voltage options'], ['Rated voltage', 'Voltage options']
+]);
+const solarAliases = new Map([
+  ['STC front power', 'STC power'], ['Power bifaciality', 'Bifaciality'],
+  ['Module efficiency at STC', 'Efficiency'], ['Front-side module efficiency at STC', 'Efficiency']
+]);
+function specKey({ label, value }, category) {
+  if (category === 'wind') {
+    // A turbine's brake is separate from the enclosure's IP rating.
+    if (label === 'Protection' && !/^IP\d/.test(value)) return 'Braking protection';
+    return windAliases.get(label) || label;
+  }
+  if (category === 'solar') return solarAliases.get(label) || label;
+  if (category === 'inverters' && label === 'PV voltage') return 'Max. PV input voltage';
+  return aliases.get(label) || label;
+}
+
 function buildNearbyComparison(item, related, base) {
   if (!related.length) return '';
   const peers = [item, ...related.slice(0, 2)];
@@ -253,13 +324,17 @@ function buildNearbyComparison(item, related, base) {
   };
   addRow('Reference model', p => model(p));
   for (const spec of (item.headlineSpecs || item.specs.slice(0, 4)).slice(0, 4)) {
-    addRow(spec.label, p => {
-      const exact = (p.headlineSpecs || []).find(s => s.label.toLowerCase() === spec.label.toLowerCase())
-        || p.specs.find(s => s.label.toLowerCase() === spec.label.toLowerCase());
-      if (exact) return exact.value;
-      // Fallback to headline spec at same semantic slot when labels vary slightly
-      const idx = (item.headlineSpecs || []).findIndex(s => s.label === spec.label);
-      return p.headlineSpecs?.[idx]?.value || '—';
+    const key = specKey(spec, item.category);
+    addRow(key === 'STC power' ? 'STC power (front)' : spec.label, p => {
+      const match = [...p.headlineSpecs, ...p.specs].find(s => specKey(s, p.category) === key);
+      if (!match && key === 'Phase' && p.category === 'inverters') {
+        const phase = p.summary.match(/\b(single|three)-phase\b/gi) || [];
+        if (phase.length === 1) return /^single/i.test(phase[0]) ? 'Single-phase' : 'Three-phase';
+      }
+      if (key === 'Max. PV input' && /^[\d,]+ W$/.test(match?.value)) {
+        return Number(match.value.replace(/[^\d]/g, '')) / 1000 + ' kW';
+      }
+      return match?.value || '—';
     });
   }
   const headerCells = peers.map((p, idx) =>
@@ -274,7 +349,7 @@ function buildNearbyComparison(item, related, base) {
   return `<section class="detail-compare section" id="compare-nearby"><div class="shell"><span class="story-label">SIDE-BY-SIDE CONTEXT</span><h2>Compare ${esc(clean(item.name))} with nearby configurations.</h2><p class="section-copy">Published supplier-reference ratings side by side within the same equipment directory to speed up preliminary selection.</p><div class="detail-compare__wrap"><table class="detail-compare__table"><thead><tr><th scope="col">Parameter</th>${headerCells}</tr></thead><tbody>${bodyRows}</tbody></table></div></div></section>`;
 }
 
-function buildProductFaqs(item, category) {
+function buildProductFaqs(item, base) {
   const name = clean(item.name);
   const ref = model(item);
   const topSpecs = (item.headlineSpecs || item.specs.slice(0, 3))
@@ -300,7 +375,7 @@ function buildProductFaqs(item, category) {
     });
   } else if (item.category === 'inverters') {
     faqs.push({
-      q: `What site parameters must match ${name} (${ref})?`,
+      q: `Which site details should I check for the ${name}?`,
       a: `Confirm the AC grid phase and voltage, PV array Voc/Vmp window at site minimum and maximum cell temperatures, MPPT input currents, and—for hybrid or off-grid models—compatible battery chemistry and DC voltage range (${topSpecs}).`
     });
   } else if (item.category === 'solar') {
@@ -315,29 +390,30 @@ function buildProductFaqs(item, category) {
     });
   }
 
+  const buyer = buyerCopy.get(item.id);
+  const link = buyer.compare
+    ? ` <a class="text-link text-link--dark" href="${base}products/details/${esc(buyer.compare)}.html">Compare the ${esc(buyer.anchor)} ↗</a>`
+    : ` <a class="text-link text-link--dark" href="${base}resources/project-checklist.html#shipping">Review the delivery checklist ↗</a>`;
+  faqs.unshift({ q: buyer.question, a: buyer.answer, link });
   faqs.push({
-    q: `What information helps quote ${name} faster on WhatsApp?`,
-    a: `Share your destination country, required quantity, grid voltage/frequency, installation environment (indoor/outdoor, ambient temperature, coastal exposure) and target delivery schedule so we can confirm the current datasheet, supply scope and export packing plan.`
+    q: `What details should I send for a quote on this model?`,
+    a: `Send the reference ${ref}, quantity, destination, site conditions and required delivery date. Include your electrical requirements and any local certification needs. Ask for the current datasheet, included accessories, lead time and written warranty terms with your quotation.`
   });
 
-  faqs.push({
-    q: `Are availability, destination certifications and warranty confirmed at quotation?`,
-    a: `Yes. The figures listed here follow the reviewed technical reference (${ref}). Current production revision, market-specific certifications, included accessories, lead time and written warranty terms are verified in the formal quotation.`
-  });
-
-  return `<section class="detail-faq section" id="buyer-questions"><div class="shell"><span class="story-label">BUYER QUESTIONS</span><h2>Common procurement questions for ${esc(name)}.</h2><div class="detail-faq__list">${faqs.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div></div></section>`;
+  return `<section class="detail-faq section" id="buyer-questions"><div class="shell"><span class="story-label">BUYER QUESTIONS</span><h2>Common procurement questions for ${esc(name)}.</h2><div class="detail-faq__list">${faqs.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}${f.link || ''}</p></details>`).join('')}</div></div></section>`;
 }
 
 function itemPage(item) {
   const category = categoryFor(item);
   const base = '../../';
-  const searchDescription = clean(item.name) + '. ' + (item.headlineSpecs || item.specs).slice(0, 2)
-    .map(spec => clean(spec.label) + ': ' + clean(spec.value)).join('; ')
-    + '. View specifications, compare options and request a quotation on WhatsApp.';
+  const buyer = buyerCopy.get(item.id);
 
   let planningGuide = category.guide;
   let planningLabel = category.guideLabel || 'Explore the planning guide';
-  if (['microinverters', 'grid-tied'].includes(item.subcategory)) {
+  if (item.subcategory === 'full-black') {
+    planningGuide = 'resources/440w-vs-450w-full-black-solar-panels.html';
+    planningLabel = 'Compare 440 W and 450 W full-black panels';
+  } else if (['microinverters', 'grid-tied'].includes(item.subcategory)) {
     planningGuide = 'resources/microinverters-vs-string-inverters.html';
     planningLabel = 'Compare microinverters and string inverters';
   }
@@ -345,17 +421,14 @@ function itemPage(item) {
   const photos = [item.image, ...(item.gallery || [])].filter((photo, index, array) => array.findIndex(candidate => candidate.src === photo.src) === index);
   const inquiry = waUrl('Hello Shandong Lantian, please quote ' + clean(item.name) + ' (technical reference ' + model(item) + '). I would like to confirm configuration, supply scope and delivery.');
   const notes = Array.isArray(item.notes) ? item.notes.join(' ') : item.notes || 'Final configuration, availability and destination-market documentation are confirmed with the quotation.';
-  const related = category.items
-    .filter(candidate => candidate.id !== item.id)
-    .sort((a, b) => Number(b.subcategory === item.subcategory) - Number(a.subcategory === item.subcategory))
-    .slice(0, 3);
+  const related = nearbyProducts(item, category, buyer.compare);
 
   const body = `<section class="catalog-product" data-product-id="${esc(item.id)}"><div class="shell">${crumbs(base, category, item)}<div class="catalog-product__grid"><div class="catalog-product__gallery"><figure class="catalog-product__image"><img data-product-image src="${base + item.image.src}" alt="${esc(item.image.alt || item.name)}" width="1000" height="1000"><button type="button" data-image-enlarge aria-label="View larger product image">View larger <span aria-hidden="true">↗</span></button></figure>${photos.length > 1 ? `<div class="catalog-product__thumbnails" aria-label="Product images">${photos.map((photo, index) => `<button type="button" data-product-photo="${esc(base + photo.src)}" data-product-alt="${esc(photo.alt || item.name)}" data-product-caption="${esc(photo.caption || 'Supplier model-family reference image.')}" aria-label="Show product image ${index + 1}" aria-pressed="${index === 0}"><img src="${base + photo.src}" alt="" width="100" height="100" loading="lazy"></button>`).join('')}</div>` : ''}<p class="catalog-product__image-caption" data-current-photo-caption>${esc(item.image.caption || 'Supplier model-family reference image.')}</p><p class="catalog-product__image-note">Supplier-reference photography. Confirm the final equipment appearance and included accessories with your quotation.</p></div><div class="catalog-product__intro"><span class="story-label">${esc(category.label)} / ${esc(item.subcategoryLabel)}</span><h1>${esc(clean(item.name))}</h1><p class="catalog-product__model">Technical reference <strong>${esc(model(item))}</strong></p><p class="catalog-product__summary">${esc(clean(item.summary))}</p><dl class="catalog-product__highlights">${(item.headlineSpecs || item.specs.slice(0, 4)).slice(0, 4).map(spec => `<div><dt>${esc(spec.label)}</dt><dd>${esc(spec.value)}</dd></div>`).join('')}</dl><div class="catalog-product__actions"><a class="button button--bright" href="${inquiry}" target="_blank" rel="noopener" data-wa-slot="product_hero" data-product-id="${esc(item.id)}">Request a quotation on WhatsApp <span aria-hidden="true">↗</span></a><a class="button button--outline-light" href="${base}resources/specifications/${item.id}.txt" download>Download specifications ↓</a></div><div class="detail-quick-contact"><span>On desktop without WhatsApp?</span><button type="button" data-wa-qr-open>Scan QR code</button><span>·</span><button type="button" data-copy-wa="${WHATSAPP_NUMBER}">Copy ${WHATSAPP_NUMBER}</button></div><p class="copy-feedback" data-copy-status role="status" aria-live="polite"></p><p class="catalog-product__availability">Configuration, availability, certification scope and commercial terms are confirmed at quotation.</p></div></div></div></section>`
     + `<nav class="catalog-product__anchors" aria-label="Product information"><div class="shell"><a href="#specifications">Specifications</a><a href="#configuration">Configuration highlights</a>${related.length ? '<a href="#compare-nearby">Compare nearby models</a>' : ''}<a href="#buyer-questions">Buyer FAQ</a><a href="#quotation">Project quotation</a><a href="${base}products/${category.file}#catalogue">Back to category ↗</a></div></nav>`
     + `<section class="catalog-specifications section" id="specifications"><div class="shell catalog-specifications__grid"><div><span class="story-label">PRODUCT SPECIFICATIONS</span><h2>The details<br>behind the configuration.</h2><p>Values below follow the referenced model or explicitly stated model family. Review the final datasheet, rated conditions and supply scope before procurement.</p><details class="catalog-source"><summary>Technical reference &amp; verification</summary><p>${esc(item.source.title || 'Supplier technical reference')}</p><p>Reference model: ${esc(model(item))}<br>Reviewed: ${esc(item.source.checked || reviewed)}</p><a href="${esc(item.source.url)}" target="_blank" rel="noopener">View original technical reference ↗</a><p>${esc(notes)}</p></details></div><div><table class="catalog-spec-table"><caption class="sr-only">${esc(clean(item.name))} reference specifications</caption><tbody>${item.specs.map(spec => `<tr><th scope="row">${esc(spec.label)}</th><td>${esc(spec.value)}</td></tr>`).join('')}</tbody></table><p class="catalog-spec-note">Published reference values are not a substitute for the final selected-model datasheet and project design.</p><div class="spec-inline-cta"><p>Need the full datasheet or compatible system pairing for <strong>${esc(clean(item.name))}</strong>?</p><a class="button button--bright" href="${inquiry}" target="_blank" rel="noopener" data-wa-slot="spec_table" data-product-id="${esc(item.id)}">Ask on WhatsApp ↗</a></div></div></div></section>`
-    + `<section class="catalog-configuration section" id="configuration"><div class="shell catalog-configuration__grid"><div><span class="story-label">CONFIGURATION HIGHLIGHTS</span><h2>Equipment with<br>a project in mind.</h2><ul>${(item.features || []).map(feature => `<li>${esc(clean(feature))}</li>`).join('')}</ul></div><div class="catalog-application-panel"><span class="story-label">APPLICATION STARTING POINTS</span><h3>Connect the product<br>to the site.</h3><div>${(item.applications || []).map(application => `<span>${esc(clean(application))}</span>`).join('')}</div><p>The complete system must account for site loads, electrical interfaces, environmental limits and local installation requirements.</p><p><a class="text-link text-link--dark" href="${base + planningGuide}">${esc(planningLabel)} <span aria-hidden="true">↗</span></a></p><p><a class="text-link text-link--dark" href="${base}resources/sizing-calculator.html">Estimate project sizing online <span aria-hidden="true">↗</span></a></p></div></div></section>`
+    + `<section class="catalog-configuration section" id="configuration"><div class="shell catalog-configuration__grid"><div><span class="story-label">CONFIGURATION HIGHLIGHTS</span><h2>Equipment with<br>a project in mind.</h2><ul>${(item.features || []).map(feature => `<li>${esc(clean(feature))}</li>`).join('')}</ul></div><div class="catalog-application-panel"><span class="story-label">APPLICATION STARTING POINTS</span><h3>Connect the product<br>to the site.</h3><div>${(item.applications || []).map(application => `<span>${esc(clean(application))}</span>`).join('')}</div><p>${esc(buyer.selection)}</p><p><a class="text-link text-link--dark" href="${base + planningGuide}">${esc(planningLabel)} <span aria-hidden="true">↗</span></a></p><p><a class="text-link text-link--dark" href="${base}resources/sizing-calculator.html">Estimate project sizing online <span aria-hidden="true">↗</span></a></p></div></div></section>`
     + buildNearbyComparison(item, related, base)
-    + buildProductFaqs(item, category)
+    + buildProductFaqs(item, base)
     + `<section class="catalog-quotation" id="quotation"><div class="shell"><div><span class="story-label">FROM PRODUCT TO PROJECT</span><h2>Let’s confirm the<br><em>right configuration.</em></h2><p>Share your country, quantity, electrical requirements, installation environment and delivery plan. Ask for the final datasheet and supply scope for this reference.</p></div><a class="button button--bright" href="${inquiry}" target="_blank" rel="noopener" data-wa-slot="product_bottom" data-product-id="${esc(item.id)}">Discuss this product on WhatsApp ↗</a></div></section>`
     + (related.length ? `<section class="catalog-related section"><div class="shell"><div class="catalog-directory__head"><div><span class="story-label">KEEP EXPLORING</span><h2>More in ${esc(category.label.toLowerCase())}.</h2></div><a class="text-link text-link--dark" href="${base}products/${category.file}#catalogue">Browse the category <span aria-hidden="true">↗</span></a></div><div class="catalog-grid">${related.map(candidate => card(candidate, base, false)).join('')}</div></div></section>` : '')
     + `<dialog class="catalog-image-dialog" id="catalog-image-dialog" aria-label="Larger product image"><button type="button" data-image-close aria-label="Close product image">×</button><img src="${base + item.image.src}" alt="${esc(item.image.alt || item.name)}" loading="lazy"><p data-enlarged-caption>${esc(item.image.caption || 'Supplier model-family reference image.')}</p></dialog>`;
@@ -363,8 +436,8 @@ function itemPage(item) {
   // Quotation catalogue without public offers or customer reviews: ItemPage avoids ineligible Product errors.
   return page(
     detailFile(item),
-    clean(item.name),
-    searchDescription,
+    buyer.title,
+    buyer.description,
     body,
     base,
     {

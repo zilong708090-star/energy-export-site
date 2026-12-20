@@ -31,6 +31,24 @@ for (const product of products) {
   assert.equal(new Set(product.specs.map(spec => spec.label.toLowerCase().trim())).size, product.specs.length, 'Unambiguous specification labels: ' + product.id);
   const detail = fs.readFileSync(path.join(root, 'products/details', product.id + '.html'), 'utf8');
   const txt = fs.readFileSync(path.join(root, 'resources/specifications', product.id + '.txt'), 'utf8');
+  // Cross-family comparisons must never substitute the value at a different
+  // model's same column position (such as IP65 for efficiency).
+  const table = detail.match(/<table class="detail-compare__table">([\s\S]*?)<\/table>/)?.[1];
+  if (table) {
+    const units = new Map([
+      ['MPPT trackers', /^\d+$/], ['Efficiency', /%/], ['Rated wind', /m\/s/],
+      ['Battery', / V/], ['Protection', /^IP\d/], ['Capacity', / Ah/],
+      ['Nominal voltage', / V/], ['STC power (front)', / Wp/],
+      ['Rotor speed', / rpm$/], ['DC options', / V$/], ['Bifaciality', /%$/],
+      ['Phase', /^(Single|Three)-phase$/], ['Max. PV input', / kW$/]
+    ]);
+    for (const [, label, row] of table.matchAll(/<th scope="row">([^<]+)<\/th>(.*?)<\/tr>/g)) {
+      if (!units.has(label)) continue;
+      for (const [, value] of row.matchAll(/<td[^>]*>([^<]*)<\/td>/g)) {
+        if (value !== '—') assert.match(value, units.get(label), product.id + ' compares ' + label + ' in the wrong units');
+      }
+    }
+  }
   assert.ok(detail.includes('data-current-photo-caption'), 'Current image caption has its own selector');
   for (const spec of product.specs) {
     assert.ok(spec.label && spec.value, 'Non-empty spec field: ' + product.id);

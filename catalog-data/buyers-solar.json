@@ -1,0 +1,110 @@
+{
+  "solar-full-black-440w": {
+    "title": "440 W Full-Black N-Type Rooftop Solar Panel",
+    "description": "Compare the 440 W full-black solar panel with the 450 W version for a fixed roof layout. Check dual-glass dimensions, weight and string voltage.",
+    "question": "How much capacity would 16 full-black 440 W panels give me?",
+    "answer": "Sixteen panels give 7.04 kWp of rated DC capacity. The same 16 roof positions would take 7.20 kWp with the 450 W version. If both layouts meet your target, compare the delivered price per watt and check the inverter voltage limits for each layout.",
+    "compare": "solar-full-black-450w",
+    "anchor": "450 W full-black solar panel",
+    "selection": "On a dark roof, request a sample of the visible finish and check that the whole order uses the same module revision."
+  },
+  "solar-full-black-450w": {
+    "title": "450 W Full-Black Dual-Glass Solar Panel",
+    "description": "Planning a 9 kWp rooftop array? Check the panel count, dimensions and electrical ratings for this 450 W full-black N-type module at 22.5% efficiency.",
+    "question": "Can I reach 9 kWp with just 20 full-black panels?",
+    "answer": "Yes. Twenty 450 W panels total 9.00 kWp under standard test conditions. Twenty 440 W panels total 8.80 kWp, so you would need a 21st panel to reach or exceed the same target. Confirm that the roof layout leaves enough space for access and mounting clearances.",
+    "compare": "solar-full-black-440w",
+    "anchor": "440 W full-black solar panel",
+    "selection": "Count usable roof positions after access aisles and setbacks. Each 450 W panel adds 10 W over the 440 W version."
+  },
+  "solar-black-frame-440w": {
+    "title": "440 W Black-Frame N-Type Solar Panel",
+    "description": "Compare a 440 W black-frame panel with its full-black counterpart for rooftop projects. Review the 144-cell format, 21 kg weight and electrical ratings.",
+    "question": "Does the full-black version change the ratings of this 440 W panel?",
+    "answer": "Both 440 W versions list the same 44.0 V operating voltage and 10.01 A current at maximum power. Their dimensions and weight also match. If the roof design calls for a uniform appearance, ask for a photograph of the exact finish before approving the order.",
+    "compare": "solar-full-black-440w",
+    "anchor": "440 W full-black panel",
+    "selection": "For an extension to an existing roof array, match the frame finish, clamp zone and string current to the installed panels."
+  },
+  "solar-black-frame-460w": {
+    "title": "460 W Black-Frame Solar Panel at 23% Efficiency",
+    "description": "Compare 460 W and 440 W black-frame solar panels for a roof with limited space. Review output, dimensions and open-circuit voltage before choosing a string layout.",
+    "question": "What changes if I switch a 10-panel string from 440 W to 460 W?",
+    "answer": "The string gains 200 W of rated capacity. Its open-circuit voltage at standard test conditions rises from 522 V to 538 V. Check the higher value against the inverter’s DC voltage limit after applying the cold-weather correction for the project site.",
+    "compare": "solar-black-frame-440w",
+    "anchor": "440 W black-frame solar panel",
+    "selection": "If the roof layout stays fixed, recalculate the cold string voltage before moving to the higher output panel."
+  },
+  "solar-clear-bifacial-430w": {
+    "title": "430 W Clear-Black Bifacial Solar Panel",
+    "description": "Review a 430 W dual-glass bifacial panel for carports and elevated roofs. Compare front ratings, rear light conditions and dimensions with the 450 W option.",
+    "question": "Does 80% bifaciality mean this panel will produce 80% more energy?",
+    "answer": "No. The 80 ± 5% figure compares rear and front power under equal illumination. A carport’s beams and the surface below it affect how much light reaches the rear. Use the 430 W front rating to compare bids and ask for the rear contribution as a separate estimate.",
+    "compare": "solar-clear-bifacial-450w",
+    "anchor": "450 W clear-black bifacial panel",
+    "selection": "For a canopy, show crossbeams and other rear obstructions on the drawing used to estimate bifacial production."
+  },
+  "solar-clear-bifacial-450w": {
+    "title": "450 W Clear-Black Bifacial Solar Panel",
+    "description": "Size a solar carport with 450 W clear-black bifacial modules. Check the 22.5% front efficiency, panel weight and rated power against the 430 W version.",
+    "question": "How much front-side capacity fits on a 24-panel carport?",
+    "answer": "With 24 panels, the 450 W version gives 10.80 kWp compared with 10.32 kWp for the 430 W version. The panels alone weigh 504 kg in either layout. Add the rails and other mounting hardware when asking for a structural review.",
+    "compare": "solar-clear-bifacial-430w",
+    "anchor": "430 W clear-black bifacial panel",
+    "selection": "Request separate front-only and rear-gain estimates for each proposed carport layout so you can compare bids consistently."
+  },
+  "solar-commercial-500w": {
+    "title": "500 W N-Type Solar Panel for Commercial Roofs",
+    "description": "Estimate the panel count and module weight for a 100 kWp warehouse roof using 500 W dual-glass panels. Compare dimensions and current with the 505 W option.",
+    "question": "How many 500 W panels should I allow for a 100 kWp warehouse roof?",
+    "answer": "At 500 W per panel, 200 modules give exactly 100 kWp of rated DC capacity. Together they weigh 4,700 kg before racking or ballast. The 505 W option reaches 100.495 kWp with 199 panels, so check whether either count fits the planned rows and strings.",
+    "compare": "solar-commercial-505w",
+    "anchor": "505 W commercial solar panel",
+    "selection": "For a 100 kWp roof, lay out 200 modules and check whether the row lengths suit the proposed inverter strings."
+  },
+  "solar-commercial-505w": {
+    "title": "505 W Commercial N-Type Solar Panel",
+    "description": "Compare a 505 W commercial solar panel with the 500 W version. Review 15.09 A operating current, 40.3 V open-circuit voltage and the 108-cell format.",
+    "question": "How do two parallel strings of 505 W panels compare with 500 W panels?",
+    "answer": "Under standard test conditions, two identical parallel strings of 505 W panels supply 30.18 A at maximum power, compared with 30.06 A for the 500 W version. The two strings of 505 W panels have a combined short-circuit current of 31.78 A. Check both ratings against the proposed inverter’s input limits.",
+    "compare": "solar-commercial-500w",
+    "anchor": "500 W commercial solar panel",
+    "selection": "Check the combined current of parallel strings against each tracker’s operating and short-circuit ratings."
+  },
+  "solar-flexible-100w": {
+    "title": "100 W Flexible Monocrystalline RV Solar Panel",
+    "description": "Check the fit of a 2.4 kg flexible solar panel on a curved RV roof. Compare two 100 W panels with a single 200 W rigid panel for weight and layout.",
+    "question": "How much weight could two flexible panels save on an RV roof?",
+    "answer": "Two 100 W flexible panels weigh 4.8 kg together. That saves 5.5 kg in panel weight compared with one 10.3 kg rigid 200 W module. Check the roof plan for two separate 1,093 × 582 mm mounting areas and include the weight of each mounting system in your comparison.",
+    "compare": "solar-compact-bifacial-200w",
+    "anchor": "200 W compact bifacial panel",
+    "selection": "For a curved vehicle roof, send the surface profile and ask for the permitted bend radius and mounting method."
+  },
+  "solar-compact-bifacial-200w": {
+    "title": "200 W Compact Bifacial Solar Panel for RVs",
+    "description": "Compare one rigid 200 W bifacial panel with two flexible 100 W panels for a cabin or RV. Check dimensions, operating voltage and charge controller limits.",
+    "question": "Can I keep the same charge controller when switching to one 200 W panel?",
+    "answer": "Check the controller’s input range first. This panel operates at 25.0 V and 8.0 A at maximum power under standard test conditions. Two matching 100 W flexible panels in series operate at 41.4 V and 4.84 A. Check the new voltage against the controller’s startup requirement and battery charging needs.",
+    "compare": "solar-flexible-100w",
+    "anchor": "100 W flexible solar panel",
+    "selection": "Check the charge controller’s start voltage and allow for shade behind the module when estimating battery charging."
+  },
+  "solar-bifacial-580w": {
+    "title": "580 W Bifacial N-Type Solar Panel",
+    "description": "Check whether a 580 W dual-glass solar panel fits your ground mount. Compare its 1,134 mm width, 32 kg weight and front rating with a larger utility module.",
+    "question": "Would a 760 W panel fit the same mounting bay as this 580 W panel?",
+    "answer": "The preliminary 760 W design is 169 mm wider and 106 mm longer than this 2,278 × 1,134 mm panel. It also adds 5 kg per position. Compare the final mounting drawings with your rail spacing, clamp locations and handling limits before changing the order.",
+    "compare": "solar-utility-bifacial-760w",
+    "anchor": "preliminary 760 W utility solar panel",
+    "selection": "Confirm the rail spacing and clamp positions for the 2,278 mm long module before finalising the mounting order."
+  },
+  "solar-utility-bifacial-760w": {
+    "title": "760 W Utility Bifacial Solar Panel (Preliminary)",
+    "description": "Review preliminary 760 W bifacial module data for utility arrays. Compare operating current with the 580 W panel and confirm final ratings and availability.",
+    "question": "Can I use the same inverter input design as for a 580 W array?",
+    "answer": "Recheck the current limits even though the maximum-power voltages are close. The preliminary 760 W panel lists 17.72 A at maximum power versus 13.62 A for the 580 W panel. Allow for rear illumination and confirm the final datasheet before choosing how many strings can share an input.",
+    "compare": "solar-bifacial-580w",
+    "anchor": "580 W bifacial solar panel",
+    "selection": "Use the preliminary dimensions only for planning. Request the final frame drawing and electrical data before ordering trackers."
+  }
+}

@@ -1,302 +1,302 @@
 {
   "version": 1,
-  "sitemapHash": "9adce324ac5f88d6503ca2b75e15d99c018fabf5fd1c3906a8f57a17b1da2146",
-  "sitemapLastmod": "2026-12-10",
+  "sitemapHash": "ed8cbb665cb99710f58a9f98c694d23fa9c1504deb172784e6f5720c0277a903",
+  "sitemapLastmod": "2026-12-20",
   "pages": {
     "https://www.photovoltaicpanels.com.cn/": {
       "file": "index.html",
-      "hash": "4547aa13168f33bbd6f43318e0d3f698e5e789d098e0296562209aff354ae723",
-      "lastmod": "2026-12-05"
+      "hash": "9538fa18cdcd46379ef2f2cd7a2f0776ce4c7bba03175b5a23387d9b7a6b1481",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/battery-modules.html": {
       "file": "products/battery-modules.html",
-      "hash": "fe0b1279d6a9450b8ba7a890945f5f6f989aada6a32ebe0887c9efa57342d050",
-      "lastmod": "2026-12-05"
+      "hash": "f7a1475cc285b6021b1bc0a67912d0b755045d61374d4e551032b6ff9b91037f",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/containerized-storage.html": {
       "file": "products/containerized-storage.html",
-      "hash": "2f3da833e515d6ebccf52fc5a805f203d01a34f3716527be45c6629b2722b004",
-      "lastmod": "2026-12-05"
+      "hash": "9f679df9acc49f0903a5e48b958766d9ca5ae060be17840b21499e1762d965c8",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-commercial-hybrid-30kw.html": {
       "file": "products/details/inverter-commercial-hybrid-30kw.html",
-      "hash": "5cb4c272a558d71d005e482b0c8f656f0359c902301c97ef17f3668731a83b43",
-      "lastmod": "2026-12-05"
+      "hash": "2d4af3daa9254e12a60a5c0402273754e4f50a970a5b4d428bfb4ae009e766d9",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-commercial-hybrid-50kw.html": {
       "file": "products/details/inverter-commercial-hybrid-50kw.html",
-      "hash": "d5e9d9c050ad5cfbf2fbd91653596c4b5b8da5733f12f002cfb4351ea79251df",
-      "lastmod": "2026-12-05"
+      "hash": "bfc6d407df82f26aa80f2ca7527071c8486849a02418452d5b784489c0dcba2c",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-grid-string-100kw.html": {
       "file": "products/details/inverter-grid-string-100kw.html",
-      "hash": "cc786c393e44504cb1cba3bb3d41d2adcaf80020466c673a92b7d3dde2e34e84",
-      "lastmod": "2026-12-05"
+      "hash": "1962d43fac558164a6d326dbc54dbaf5f7502ebb604354c053566a28e6e69e5b",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-grid-string-20kw.html": {
       "file": "products/details/inverter-grid-string-20kw.html",
-      "hash": "3fd4c0bf4f40d0b80a92d48b4f132e7f22d214dded818c2a7bf0bacce7e203e2",
-      "lastmod": "2026-12-05"
+      "hash": "5a547d2bd10a8cf26013158f6bc1a8051c2ddd42626485d4f0a38abb340400a4",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-grid-string-40kw.html": {
       "file": "products/details/inverter-grid-string-40kw.html",
-      "hash": "0b7587050d7a11bbdcfd6d17eaf1e585ae9c457e820dfbb25d0da9dbe7b0f305",
-      "lastmod": "2026-12-05"
+      "hash": "dfbc26c4b44dccec57146503fd0751d62d6285286e9d3717aa3e949e029e5883",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-grid-string-50kw.html": {
       "file": "products/details/inverter-grid-string-50kw.html",
-      "hash": "dad2f28d772d665880a3c476b461c137ef60fe61816cd884e4f1d47e006de7b0",
-      "lastmod": "2026-12-05"
+      "hash": "13c667e244dd9ca1822b6f24d29eefe5664985f469d9460b2736c6a393a92a9e",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-micro-2000w.html": {
       "file": "products/details/inverter-micro-2000w.html",
-      "hash": "4e04520fce73678db253078bfb8fda3b3a00fe4872fc1aebebb8dc068e6c73ab",
-      "lastmod": "2026-12-05"
+      "hash": "8e965580bd2c1c1b9caeea94eee914d2b03b63a94a72ea3a74f52d91efe1fda4",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-micro-800w.html": {
       "file": "products/details/inverter-micro-800w.html",
-      "hash": "d477b37174742882ca4962859c9566ed1630db0c596d8a257426687b4bb50e09",
-      "lastmod": "2026-12-05"
+      "hash": "35d6b654cad2b2f2f89a2ed35f88cee56b5a83e858449bf7bb45a9085102cf04",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-off-grid-5kw.html": {
       "file": "products/details/inverter-off-grid-5kw.html",
-      "hash": "aef00a7c2b437a2b87aa472d35f55ba291f5443a768d6404f346f5093a9c4dfd",
-      "lastmod": "2026-12-05"
+      "hash": "8e681005fe13fcdd5834f79e81587b30de28f1d370b31d036a94e45c3e9c93a6",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-off-grid-8-8kw.html": {
       "file": "products/details/inverter-off-grid-8-8kw.html",
-      "hash": "5d376e26739cba227d3fb05c5879a826b825b2d3758a672a2cb6f69cb950faae",
-      "lastmod": "2026-12-05"
+      "hash": "968ea14d81de8b2c4a3ec6f17eb408a979369eb29f17f3b21b5571312f974524",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-single-hybrid-3-6kw.html": {
       "file": "products/details/inverter-single-hybrid-3-6kw.html",
-      "hash": "eae95839222aefc9fcea29ffb13e9ce8eeaefba3a2bd51004c740f7b14a02f02",
-      "lastmod": "2026-12-05"
+      "hash": "f4110a59dc6d28eb31b04a87688925fba10410e015e0c605489e2c3152ad7403",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-single-hybrid-6kw.html": {
       "file": "products/details/inverter-single-hybrid-6kw.html",
-      "hash": "a0c7c1e13f4d5b49c1ec7cda062eb2bb55f78e7cd076b8e0217597ffc421f253",
-      "lastmod": "2026-12-05"
+      "hash": "e7b2927b7b031b7e3f9fe0b9fa205fbff69d6f2973860c640ede3c0fb9eb9d13",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-three-hybrid-12kw.html": {
       "file": "products/details/inverter-three-hybrid-12kw.html",
-      "hash": "fbd02a268dea13607c14d5c5f3840aa859217893ee68c788a54a642f34838d60",
-      "lastmod": "2026-12-05"
+      "hash": "5abb5177b1909c7bcad0d3122cfd362bf9308ed2f1868b07ab4238940b37bb0b",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/inverter-three-hybrid-8kw.html": {
       "file": "products/details/inverter-three-hybrid-8kw.html",
-      "hash": "e734e2221fb2768aefb60afae95d0703c3e99dc06d76dfad53e43f6c7e240c20",
-      "lastmod": "2026-12-05"
+      "hash": "cfb40bb847f9bfc51c22bc7d14dc4d7955e661d4cb51718f03e572707652cd9c",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-bifacial-580w.html": {
       "file": "products/details/solar-bifacial-580w.html",
-      "hash": "bba4f546bc28ee1ae0b20b026fae377ff231dd147ef1a09ee948f69deaa6dafa",
-      "lastmod": "2026-12-05"
+      "hash": "8f763a0926bff203fe48430411269cc9abacd7166b47a1beaa6f9dfd0d15eb4e",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-black-frame-440w.html": {
       "file": "products/details/solar-black-frame-440w.html",
-      "hash": "79bc7300015604297bf5307bc17e0045277a6075ed2d71f0852236650df5abfe",
-      "lastmod": "2026-12-05"
+      "hash": "64c920c6e2c36794a332576b5666121a221e4faebbda172c2cdc343f29e25f2a",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-black-frame-460w.html": {
       "file": "products/details/solar-black-frame-460w.html",
-      "hash": "6c7ee005f61927b0ded8ce6af99ee4522fe2a78200817f53800dd9713fd178b5",
-      "lastmod": "2026-12-05"
+      "hash": "a7079865424cb814c962f5c6e5cfd693c53bd65c35507b37ceb1358a56189d2f",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-clear-bifacial-430w.html": {
       "file": "products/details/solar-clear-bifacial-430w.html",
-      "hash": "770d4cad386ae5049f8279bf8e847a7ba54430cb0b3e9144af998d8e17f588f9",
-      "lastmod": "2026-12-05"
+      "hash": "300a1e8929e72919c078007e382ac9df112149e73f1dcb459e4d89efcdfd6c62",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-clear-bifacial-450w.html": {
       "file": "products/details/solar-clear-bifacial-450w.html",
-      "hash": "9786ccf9bff270f376f2a3f374e84526595c68de8ceb8adcecd65c01573b7a05",
-      "lastmod": "2026-12-05"
+      "hash": "01e4e85c7fe9864c3de8d9f7d825495b4269bd4f91eb4566f316ba0564eb63ff",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-commercial-500w.html": {
       "file": "products/details/solar-commercial-500w.html",
-      "hash": "33ca23dc8aff65cb8e080414b83cf21b683d2a1471f314bfc3bd276527dd3367",
-      "lastmod": "2026-12-05"
+      "hash": "dc46fe8a373700242383b31909d3cf09eef3d599998f85eeb85950e911e6fef2",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-commercial-505w.html": {
       "file": "products/details/solar-commercial-505w.html",
-      "hash": "18013633048a5e38d2a9fae07654fb21f810612099884ea945dea55090d2ef65",
-      "lastmod": "2026-12-05"
+      "hash": "dad8e1ae4599fcbd3c6a747820197b349cea823f53673161c534dbfb35e5cfb4",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-compact-bifacial-200w.html": {
       "file": "products/details/solar-compact-bifacial-200w.html",
-      "hash": "dca6f872ba5b7670a82eaedfefe2f8c66e37a05d4b60b283aa2f703eb7795599",
-      "lastmod": "2026-12-05"
+      "hash": "ee6049a794057f6c28d354ce7719b50b471ee87489fa163250ed3d4374051976",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-flexible-100w.html": {
       "file": "products/details/solar-flexible-100w.html",
-      "hash": "f2400071a9231960c25ddc34a045d07bd4f8d653fa96b8919719e68a4aac092c",
-      "lastmod": "2026-12-05"
+      "hash": "b270340aad73be46fc0953e7ecb4084a65e673eb37a83fad414674787885be47",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-full-black-440w.html": {
       "file": "products/details/solar-full-black-440w.html",
-      "hash": "4b33b3bd45a7133a5d994e7daaa113697d9e57e09dd33233da8aee59c4850957",
-      "lastmod": "2026-12-05"
+      "hash": "dbab45fe4dfa6a878c58c7b36f450813e01a10ee834625bb1f5b3293bc987b71",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-full-black-450w.html": {
       "file": "products/details/solar-full-black-450w.html",
-      "hash": "a2cd4149ab869b8e2ff339415a2b61f47158ebbe44a2791499d14635a7ebf299",
-      "lastmod": "2026-12-05"
+      "hash": "5ad0601cbabfc620f652e4bfefd941275bd5598a27e2a13eeb629e27cde20570",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/solar-utility-bifacial-760w.html": {
       "file": "products/details/solar-utility-bifacial-760w.html",
-      "hash": "4024e8f1254f8422635c93b051cb0c348bc6fd7473117c26281cf9835a4aa66e",
-      "lastmod": "2026-12-05"
+      "hash": "fe3717e2cf2289ed414f2bafb06f1060d473ac54e700a641e1c38648df83c375",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-air-215kwh.html": {
       "file": "products/details/storage-air-215kwh.html",
-      "hash": "017c29c64bebe4f667d613a5f34be183bd9cd6dddf50c9679c199b2bb6700b80",
-      "lastmod": "2026-12-05"
+      "hash": "71a59537d76d561565e55b9e092355cd86f94d6c2e449e1fb74aebcb0729e3e8",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-container-3700kwh.html": {
       "file": "products/details/storage-container-3700kwh.html",
-      "hash": "b766971e3611c01a50cf53d41b94b331885ecc8fe9942cec98c2f62243414861",
-      "lastmod": "2026-12-05"
+      "hash": "8282eea651553c428ae7fe3dd15e45ed107f39ff52b619ce09af274dcf410221",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-hv-stacked-20kwh.html": {
       "file": "products/details/storage-hv-stacked-20kwh.html",
-      "hash": "d2bdb36cac3106d66928b046aebdec1afafd6f9e29ac08a5f33d0ed247af637d",
-      "lastmod": "2026-12-05"
+      "hash": "59aa0891397391259e298bde42ef08014b7207772693b1acd210b479498640f7",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-hv-stacked-30kwh.html": {
       "file": "products/details/storage-hv-stacked-30kwh.html",
-      "hash": "66bca86f21b41b462c76c97e13c826800c8c232c8efa2d788c3c9c77bd951c6e",
-      "lastmod": "2026-12-05"
+      "hash": "d5d9e217ef04de629523f8d015de7b84e42c8f6d043fe8bbb66ad02f06ca30d5",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-hv-stacked-40kwh.html": {
       "file": "products/details/storage-hv-stacked-40kwh.html",
-      "hash": "35d31df2d96434f77f0f7b12fa7bd27a42819610af07d01ab6d159236933d3a2",
-      "lastmod": "2026-12-05"
+      "hash": "8637c1e1623cdf3fd1151e6aaa1a9238ac4a70d1c9549877ed9790d6d7cf7da3",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-liquid-215kwh.html": {
       "file": "products/details/storage-liquid-215kwh.html",
-      "hash": "4f9c1bd73a44b0d41299677dc28e21b7fa822bea382caaa8bc223ca3b025f24f",
-      "lastmod": "2026-12-05"
+      "hash": "ef629d22a7db359d9d781ffadbd000408b4dad2c1024f75e93e5fe3ace016604",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-liquid-261kwh.html": {
       "file": "products/details/storage-liquid-261kwh.html",
-      "hash": "32ccc26683ae220faf85fb3b20c5b114724f68dc028e7528c4054260f320a212",
-      "lastmod": "2026-12-05"
+      "hash": "c37f124de293469a43c2e4763cb6e657b11a046d77251ecb72b44812d86004bc",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-rack-25v-100.html": {
       "file": "products/details/storage-rack-25v-100.html",
-      "hash": "8213774e3a5d8f2aa5558c748ef2fbda82f082af454ed60bbd744dfaf2b544dc",
-      "lastmod": "2026-12-05"
+      "hash": "cd5fe02b2e63f16cf0ed9cfcf6675defcddf52b691ce23fde0c60157d997f417",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-rack-25v-200.html": {
       "file": "products/details/storage-rack-25v-200.html",
-      "hash": "de777eb1e5299c3e9326764f4705e09464b8351449a2a2ac9ee97a303435ebbe",
-      "lastmod": "2026-12-05"
+      "hash": "1dfc358313f966ed0d1c4c379bd5304045d0b5cafee2ccc74c7fb9995cb14ab7",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-rack-51v-200.html": {
       "file": "products/details/storage-rack-51v-200.html",
-      "hash": "e64515f9225cce300d6a7c92fb7be0ce4f1b5b76cc470e23705275e65f6a518e",
-      "lastmod": "2026-12-05"
+      "hash": "942d326773116d21623d03926989d8acb549a9591ea17791e69dd88e7048e681",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-rack-5kwh.html": {
       "file": "products/details/storage-rack-5kwh.html",
-      "hash": "bc249c4b9e75e40d7250538d9a8be8a6a1ef1e213d49dadc6f2ec31ced48f9e7",
-      "lastmod": "2026-12-05"
+      "hash": "e3c39c91f32f96a817486f58731acef71cbd41cb3cf58e9490019df90fe9948b",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/storage-wall-5kwh.html": {
       "file": "products/details/storage-wall-5kwh.html",
-      "hash": "c3c2ec619069e1b315a3c5cd7f67705228bab9a56146edb3ecef2135324b715b",
-      "lastmod": "2026-12-05"
+      "hash": "ec1e7780d8dba2e9418f839a142e37f43ac3bc35b4974a8d95ac71eab2ccc0a5",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-10kw-pitch-controlled.html": {
       "file": "products/details/wind-10kw-pitch-controlled.html",
-      "hash": "20971cf0c20567d5e9eb41a31632d72f985ff3b1818fba48d46fb1a22a181b34",
-      "lastmod": "2026-12-05"
+      "hash": "5396292e879afc2be3223c28d30203c817787e46665af9d60c54b63b91a4e5d5",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-1500w-horizontal.html": {
       "file": "products/details/wind-1500w-horizontal.html",
-      "hash": "c39e1926b1382932f3ec1cde4cb39c7699b951293aaa4bbaae438027f11ff4b0",
-      "lastmod": "2026-12-05"
+      "hash": "6d25988670390d09139abb94bfcbd4481770ef003c30929d9acb52ad1ccbed0a",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-1kw-vertical.html": {
       "file": "products/details/wind-1kw-vertical.html",
-      "hash": "2e80b5781941e2840f26004a44fb65866ac1fedf281acb22023093efe15ee1f6",
-      "lastmod": "2026-12-05"
+      "hash": "5607bd046c795a2446532418329504aad7ee308bd17e6c872ebb1584d0d973ca",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-20kw-horizontal.html": {
       "file": "products/details/wind-20kw-horizontal.html",
-      "hash": "f27658d5241b7405f75b6db2220ea5d630c5caf999b0829cae50901411792b77",
-      "lastmod": "2026-12-05"
+      "hash": "561f974bbda1d24018e8fc9d6e3ca29b658e313c34afa28826943c75acbbbedc",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-2500w-vertical.html": {
       "file": "products/details/wind-2500w-vertical.html",
-      "hash": "af7886b40c5d6039237440da4ee294b826e1318e00e995f86d4edf73a3c30645",
-      "lastmod": "2026-12-05"
+      "hash": "e5ff937b14003ec7eb897fe942357602db23d2146b0b7b4b29e261cd235b205a",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-2kw-horizontal.html": {
       "file": "products/details/wind-2kw-horizontal.html",
-      "hash": "4e5cb47972dd3686b1ccf98ad07bd497ba5d2b1e11106588e7328734f4f27f09",
-      "lastmod": "2026-12-05"
+      "hash": "b6c8d40a36165f35af592e32dd5ca0688466e430e7cb536ebcf8cbe57b6586ca",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-30kw-pitch-controlled.html": {
       "file": "products/details/wind-30kw-pitch-controlled.html",
-      "hash": "3385f1efcba1d062e3d02d3a07599ed91cc31c54ba04d6e598c87e9da54daed7",
-      "lastmod": "2026-12-05"
+      "hash": "2c20ccc385b6dbb916a5d1ba718b30b32b12de047f2cdb084d2189e7bb597d6b",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-3kw-horizontal.html": {
       "file": "products/details/wind-3kw-horizontal.html",
-      "hash": "bc1e34d3766f5581f523fbbee992783e06f2561bba97780feb2991c10070b1a7",
-      "lastmod": "2026-12-05"
+      "hash": "97ab4b563a0deb2d2819fa3a49faa8183d571485b96e239edb391d25b9e18abf",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-400w-carbon-horizontal.html": {
       "file": "products/details/wind-400w-carbon-horizontal.html",
-      "hash": "dbfd89b3ff140271af0717c4055b8e965b5806622d4907ff6b5737882b35a39b",
-      "lastmod": "2026-12-05"
+      "hash": "f50a7218c4f2b3d7404bcbe8fae0b77ac9221803f791e891402d71dc96696af5",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-500w-horizontal.html": {
       "file": "products/details/wind-500w-horizontal.html",
-      "hash": "7f2e14dc1fa3137a1f8d827d848d4355ad6cf391ea6aefb17b193b113b8231f5",
-      "lastmod": "2026-12-05"
+      "hash": "743422587dbfca11dd6a0ed960220c49c4576c169f58fd99330bbc5feb0652f9",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-5kw-pitch-controlled.html": {
       "file": "products/details/wind-5kw-pitch-controlled.html",
-      "hash": "c6dac1224dd82e2142d7c38311482c136b6805f8fa7d5df860c1b665b8f37534",
-      "lastmod": "2026-12-05"
+      "hash": "eb01e6cea0f3e7fcd87df33d6710beb13985ba5034b47dd5fad5d6b768070c4c",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/details/wind-5kw-vertical.html": {
       "file": "products/details/wind-5kw-vertical.html",
-      "hash": "c4b9f271cc64c3128d72c0a6627139ef47953f4f6a17535ae2e7729b59f65038",
-      "lastmod": "2026-12-05"
+      "hash": "d6f387686be2c504e985e6c76ca340a8f7fcd3151676e69c0892c3e2d2d7647e",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/energy-storage.html": {
       "file": "products/energy-storage.html",
-      "hash": "21c751b0d3e795fe7da7fae330194e897e898c5c86a9b7c6173860f1c35ac996",
-      "lastmod": "2026-12-05"
+      "hash": "29b2d99ca6a44f74290910b633b1dfd6143e14930a42752ad72fc2af359e47e0",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/index.html": {
       "file": "products/index.html",
-      "hash": "e12ddf86232e669e664ec29c03824b55a064b4df441cf7c92e0e00e60ac60175",
-      "lastmod": "2026-12-05"
+      "hash": "1b7f5327cbac1e14c9911fd99fad18a0f9b78d67d4260223a2413ced12167671",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/inverters.html": {
       "file": "products/inverters.html",
-      "hash": "c168cb7b4c7fd86230b7f076226f01898f4930236f3ca5217a7c861b80e9f410",
-      "lastmod": "2026-12-05"
+      "hash": "d3b4b2485b2039e6c69c8d1c5256cc6db1eb93df7d35a7c16e817351a283fcd5",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/solar-modules.html": {
       "file": "products/solar-modules.html",
-      "hash": "b4654bbca2ef6a8b8d1dfc825467427655ab507eec0b6a966683d662ce166206",
-      "lastmod": "2026-12-05"
+      "hash": "f94e70e93a1fd7cd72ccc3a033b7d26af00fc449b8da781dfb10be36abde34c2",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/products/wind-turbines.html": {
       "file": "products/wind-turbines.html",
-      "hash": "7f32371c731cb2fe0fe1434fbfe02205add448883b3bbb3705469a94f6f883ed",
-      "lastmod": "2026-12-05"
+      "hash": "c1bd29feb90c101ac72faf8904981de30411eca3dc2f83c913eebfdc3f495fab",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/440w-vs-450w-full-black-solar-panels.html": {
       "file": "resources/440w-vs-450w-full-black-solar-panels.html",
-      "hash": "006dbd03db4e5010d2a40252c8f1a1b4ceded69c26565efa7cd304247a6d9993",
-      "lastmod": "2026-12-10"
+      "hash": "1243405976cf6a899b9af2c32523a1a536e3bae5b5db982ae3460268b87ad590",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/air-cooled-vs-liquid-cooled-bess.html": {
       "file": "resources/air-cooled-vs-liquid-cooled-bess.html",
@@ -310,13 +310,13 @@
     },
     "https://www.photovoltaicpanels.com.cn/resources/complete-solar-storage-system.html": {
       "file": "resources/complete-solar-storage-system.html",
-      "hash": "e5a5cebf58f3641361cc853cfdecedaa2e6be4218c2a7f2ca577a9c1dbfe7567",
-      "lastmod": "2026-12-05"
+      "hash": "1404cfbc1a09fed1bca4d954d389e866a377faa38c6a1a0ddb4eba6e82a9f4aa",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/hybrid-power.html": {
       "file": "resources/hybrid-power.html",
-      "hash": "a643fea17226e74176e1921df221acdea4610173fbff7f7e93ff9ea3d6cc235a",
-      "lastmod": "2026-12-05"
+      "hash": "d8f4078603267310dbcd7d15eb8ff0c28e06d06bd352e07ccaeb911fb1650ca7",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/index.html": {
       "file": "resources/index.html",
@@ -325,8 +325,8 @@
     },
     "https://www.photovoltaicpanels.com.cn/resources/lv-vs-hv-lithium-battery-modules.html": {
       "file": "resources/lv-vs-hv-lithium-battery-modules.html",
-      "hash": "909c26e425cd4e278649618a0f63a5b8ecb3669ce258aee4c520288507eddad5",
-      "lastmod": "2026-12-05"
+      "hash": "70aaf88980b89d5c7d177ca19f0f2e4fea22082901380210b08986f32cda50ab",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/microinverters-vs-string-inverters.html": {
       "file": "resources/microinverters-vs-string-inverters.html",
@@ -340,8 +340,8 @@
     },
     "https://www.photovoltaicpanels.com.cn/resources/project-checklist.html": {
       "file": "resources/project-checklist.html",
-      "hash": "7e71edc1b391a48b7d6798c7a724aa694dd061f7c64b08da715e87486b82a897",
-      "lastmod": "2026-12-05"
+      "hash": "24d2ceef23166a6dc4bdf80d9b59b9b608e4639b977220eeb6ebc2aa474aede0",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/sizing-calculator.html": {
       "file": "resources/sizing-calculator.html",
@@ -350,8 +350,8 @@
     },
     "https://www.photovoltaicpanels.com.cn/resources/storage-planning.html": {
       "file": "resources/storage-planning.html",
-      "hash": "44fa05e8f124f5f99eb5a8bda9d88bad993c3b804eba4b20ef5d52b8135787a6",
-      "lastmod": "2026-12-05"
+      "hash": "03cce6421f8bf9582071c08177e3e363ef7b51a03334eb61521022985441a799",
+      "lastmod": "2026-12-20"
     }
   }
 }
