@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sitemapHash": "ed8cbb665cb99710f58a9f98c694d23fa9c1504deb172784e6f5720c0277a903",
+  "sitemapHash": "b1ee6074b12e9ecf30c531181ec68d7b94f1e82f2166f81775fe3e3b13099dc1",
   "sitemapLastmod": "2026-12-20",
   "pages": {
     "https://www.photovoltaicpanels.com.cn/": {
@@ -293,9 +293,34 @@
       "hash": "c1bd29feb90c101ac72faf8904981de30411eca3dc2f83c913eebfdc3f495fab",
       "lastmod": "2026-12-20"
     },
+    "https://www.photovoltaicpanels.com.cn/resources/100kw-factory-backup-215kwh-bess.html": {
+      "file": "resources/100kw-factory-backup-215kwh-bess.html",
+      "hash": "45218df8741a233255f9deb2683346ea8866674a07012c4f54544a53b238b80b",
+      "lastmod": "2026-12-20"
+    },
+    "https://www.photovoltaicpanels.com.cn/resources/25-6v-vs-51-2v-rack-battery-cabinet-fit.html": {
+      "file": "resources/25-6v-vs-51-2v-rack-battery-cabinet-fit.html",
+      "hash": "b4292d62015357f420550d7514a895bd363ef3da5a94da40e2075c90371fb3e5",
+      "lastmod": "2026-12-20"
+    },
+    "https://www.photovoltaicpanels.com.cn/resources/2kw-vs-3kw-wind-turbine-solar-hybrid.html": {
+      "file": "resources/2kw-vs-3kw-wind-turbine-solar-hybrid.html",
+      "hash": "834bf6b65fbf30f1588bda47653706cae4165d0dcbcde85b1b27e68c3df4a318",
+      "lastmod": "2026-12-20"
+    },
     "https://www.photovoltaicpanels.com.cn/resources/440w-vs-450w-full-black-solar-panels.html": {
       "file": "resources/440w-vs-450w-full-black-solar-panels.html",
       "hash": "1243405976cf6a899b9af2c32523a1a536e3bae5b5db982ae3460268b87ad590",
+      "lastmod": "2026-12-20"
+    },
+    "https://www.photovoltaicpanels.com.cn/resources/580w-vs-760w-bifacial-solar-panels.html": {
+      "file": "resources/580w-vs-760w-bifacial-solar-panels.html",
+      "hash": "153c7dcc7f43cfc031d52475a19bb1979c8b1301aedb0c2eea63afa06c0abc38",
+      "lastmod": "2026-12-20"
+    },
+    "https://www.photovoltaicpanels.com.cn/resources/5kw-vs-8-8kw-off-grid-inverters.html": {
+      "file": "resources/5kw-vs-8-8kw-off-grid-inverters.html",
+      "hash": "c6a942c3fcf80876710fe2ae66945598f15cafe864d1a72c58e6017ab125ea0b",
       "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/air-cooled-vs-liquid-cooled-bess.html": {
@@ -315,13 +340,18 @@
     },
     "https://www.photovoltaicpanels.com.cn/resources/hybrid-power.html": {
       "file": "resources/hybrid-power.html",
-      "hash": "d8f4078603267310dbcd7d15eb8ff0c28e06d06bd352e07ccaeb911fb1650ca7",
+      "hash": "3c340376a5a651faad08a8a57f51c241ddeac9b99696c99ac6b2b2237fc2edf1",
       "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/index.html": {
       "file": "resources/index.html",
-      "hash": "a9660a30b88a29979b9bbaf0fac133b5d64456d49b547f6bc5b300d82005e98b",
-      "lastmod": "2026-12-10"
+      "hash": "93b2eeec37a93dfb559653ad025f5d244e97d69b834a2a9df001e74cf5b95035",
+      "lastmod": "2026-12-20"
+    },
+    "https://www.photovoltaicpanels.com.cn/resources/lifepo4-battery-backup-runtime.html": {
+      "file": "resources/lifepo4-battery-backup-runtime.html",
+      "hash": "29f327b64e7e7e26af6c131be5d7763c50d8c35e28b20bb550f2178e1380a55d",
+      "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/lv-vs-hv-lithium-battery-modules.html": {
       "file": "resources/lv-vs-hv-lithium-battery-modules.html",
@@ -340,7 +370,7 @@
     },
     "https://www.photovoltaicpanels.com.cn/resources/project-checklist.html": {
       "file": "resources/project-checklist.html",
-      "hash": "24d2ceef23166a6dc4bdf80d9b59b9b608e4639b977220eeb6ebc2aa474aede0",
+      "hash": "fa8ebf2711e53e8ad738d5e7f5af1ee520f0466789f967b1f384c5913b240711",
       "lastmod": "2026-12-20"
     },
     "https://www.photovoltaicpanels.com.cn/resources/sizing-calculator.html": {
@@ -350,7 +380,7 @@
     },
     "https://www.photovoltaicpanels.com.cn/resources/storage-planning.html": {
       "file": "resources/storage-planning.html",
-      "hash": "03cce6421f8bf9582071c08177e3e363ef7b51a03334eb61521022985441a799",
+      "hash": "d88b1dd607a1c6eb8be7a615f00519cf7489dfad3da7682e61f562f951979e8b",
       "lastmod": "2026-12-20"
     }
   }
